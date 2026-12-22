@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="184" viewBox="0 0 920 184" role="img" aria-labelledby="title description">
+<title id="title">What changed for the same 120 questions?</title>
+<desc id="description">Both variants recovered all sources in 39 cases, adding links gained 46 and lost 4, and neither succeeded on 31.</desc>
+<rect width="920" height="184" rx="14" fill="#10182b"/>
+<g font-family="system-ui,sans-serif" fill="#f4f7ff">
+<text x="40" y="38" font-weight="600" font-size="21">Paired outcomes at five passages</text>
+<text x="880" y="38" font-size="15" text-anchor="end" fill="#b7c2db">MuSiQue dev / 120 two-hop questions</text>
+<g transform="translate(40 62)">
+<rect width="273" height="42" fill="#a7acff"/>
+<rect x="273" width="322" height="42" fill="#62e1c8"/>
+<rect x="595" width="28" height="42" fill="#ffae8e"/>
+<rect x="623" width="217" height="42" fill="#586781"/>
+<g font-size="18" font-weight="700" text-anchor="middle" fill="#0d1425">
+<text x="136.5" y="28">39</text><text x="434" y="28">46</text>
+<text x="609" y="28">4</text><text x="731.5" y="28" fill="#fff">31</text>
+</g></g>
+<g font-size="16">
+<rect x="40" y="137" width="13" height="13" fill="#a7acff"/><text x="64" y="149">Both complete</text>
+<rect x="261" y="137" width="13" height="13" fill="#62e1c8"/><text x="285" y="149">With links only</text>
+<rect x="480" y="137" width="13" height="13" fill="#ffae8e"/><text x="504" y="149">Without links only</text>
+<rect x="721" y="137" width="13" height="13" fill="#586781"/><text x="745" y="149">Neither</text>
+</g></g>
+</svg>

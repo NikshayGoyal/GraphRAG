@@ -1,3 +1,5 @@
+> The bullets below refer to the **older mixed-hop experiment**. For current two-hop results, scope and counterexamples see the [validation report](VALIDATION-REPORT.md). Do not combine the two 120-question samples.
+
 # GraphRAG | Resume and interview guide
 
 ## 09 / Portfolio positioning

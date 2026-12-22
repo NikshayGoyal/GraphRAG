@@ -2,7 +2,8 @@
 import json
 import re
 import time
-from sklearn.feature_extraction.text import TfidfVectorizer, ENGLISH_STOP_WORDS
+from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
+from .adaptive_retrieval import lexical_index
 from .extraction import ProviderError
 
 MODES = ('TF-IDF baseline', 'Graph + text', 'Community + text')
@@ -16,19 +17,30 @@ def words(text):
 def lexical_scores(query, texts):
     if not texts:
         return []
-    vectorizer = TfidfVectorizer(stop_words='english', ngram_range=(1, 2), sublinear_tf=True)
-    try:
-        matrix = vectorizer.fit_transform(texts)
-    except ValueError:
-        return [0.0] * len(texts)
+    return _score_matrix(query, lexical_index(texts), len(texts))
+
+
+def _score_matrix(query, fitted, size):
+    vectorizer, matrix = fitted
+    if matrix is None:
+        return [0.0] * size
     return (matrix @ vectorizer.transform([query]).T).toarray().ravel().tolist()
+
+
+def _chunk_scores(query, index):
+    # An adaptive search may already have built this exact matrix. Only reuse
+    # it when both text and order match. Never add cache state to saved indexes.
+    texts = [c["text"] for c in index["chunks"]]
+    if index.get("_adaptive_texts") == tuple(texts) and "_adaptive_tfidf" in index:
+        return _score_matrix(query, index["_adaptive_tfidf"], len(texts))
+    return lexical_scores(query, texts)
 
 
 def retrieve(query, index, mode='Graph + text', top_k=5, max_chars=12000, hops=2, graph_weight=0.3):
     if mode not in MODES or not 1 <= top_k <= 20 or not 0 <= hops <= 2 or max_chars < 100:
         raise ValueError('Invalid retrieval settings.')
     chunks, graph = index['chunks'], index['graph']
-    scores = dict(zip((c['id'] for c in chunks), lexical_scores(query, [c['text'] for c in chunks])))
+    scores = dict(zip((c['id'] for c in chunks), _chunk_scores(query, index)))
     reasons = {cid: ['lexical'] if score > 0 else [] for cid, score in scores.items()}
     selected_edges, selected_communities = [], []
     if mode == 'Graph + text' and graph:

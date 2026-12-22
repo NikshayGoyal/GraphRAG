@@ -4,13 +4,35 @@ Which reservoir supplies a plant operated by a subsidiary? The answer can be spr
 
 **Try it without an API key.** The demo indexes TXT, Markdown, PDF and DOCX files. TF-IDF works offline after installation. A quantized MiniLM encoder adds semantic search on CPU. Explicit relationships support cited answers. Shared mentions guide search but cannot establish a fact on their own.
 
-[Run locally](#run-on-windows) | [Docker](#docker-quick-start) | [Reproduce results](docs/REPRODUCE.md) | [Reviewer findings](docs/REVIEWERS.md) | [Technical audit](docs/AUDIT.md)
+[Run locally](#run-on-windows) | [Docker](#docker-quick-start) | [Reproduce results](docs/REPRODUCE.md) | [Reviewer findings](docs/REVIEWERS.md) | [Technical audit](docs/VALIDATION-REPORT.md)
 
 ![Three reports trace the path from Aster Holdings via Boreal Components and Cedar Plant to Echo Reservoir](docs/chain.png)
 
 *Local demo with fictional reports and generation disabled. The graph shows the three relationships used in the answer.*
 
-## What changed when passage links were enabled?
+## When did links help?
+
+On **120 two-hop MuSiQue-Full development questions**, iterative retrieval found both supporting paragraphs in **85 cases with passage links and 43 without**. The same ranker, 20 candidate paragraphs, five chunks and 12,000-character limit were used in both settings. The 35.00 percentage point gain measures evidence retrieval. The local reader and optional generator were outside this comparison.
+
+| Method | Complete@5 | Mean Recall@5 |
+|---|---:|---:|
+| BM25 | 40/120 | 60.00% |
+| MiniLM | 42/120 | 65.42% |
+| BM25 + MiniLM rank fusion | 37/120 | 62.50% |
+| Hybrid with centroid feedback | 46/120 | 65.42% |
+| Iterative without links | 43/120 | 64.58% |
+| Iterative with links, lexical only | 80/120 | 79.58% |
+| Iterative with links and MiniLM | **85/120** | **82.92%** |
+
+![Paired retrieval counts for the same two-hop questions](docs/paired.svg)
+
+Links helped on 46 questions and hurt on four. A Peter Pan question pulled in other adaptations and displaced a biography-related source. The new cohort excludes prior component IDs and prior candidate text from its gold supports. Shared distractors and topic overlap remain possible. A separate three-hop sample gave 4/10 versus 3/10, too small to establish generalization. The application runs locally with no paid API calls in the benchmark.
+
+[Full audit, baselines and failure analysis](docs/VALIDATION-REPORT.md) | [Research and trade-offs](docs/RESEARCH.md) | [Run plan](docs/NEXT-AUDIT.md) | [Selections](results/validation/cases.jsonl)
+
+The graph ranker mixes TF-IDF and MiniLM relevance, expansion from selected passages, clause coverage and a redundancy penalty. On a separate 80-chunk **lexical** fixture, sharing TF-IDF with the comparison panel reduced warm median worker time from 13.59 to 3.89 ms across three runs. This excludes HTTP, neural inference and generation. See the [profile and rerun instructions](docs/VALIDATION-REPORT.md#warm-local-worker-profile).
+
+## Earlier mixed-hop study
 
 On 120 answerable MuSiQue-Full development questions, the same iterative ranker found all supporting paragraphs in **61 cases with links and 32 without**. The paired gain was 24.17 percentage points (95% stratified bootstrap interval +16.67 to +32.50). The intervention removes both the links and the derived probes. It does not isolate individual score coefficients.
 
@@ -94,6 +116,12 @@ flowchart TD
 | [benchmarks](benchmarks/) | Frozen experiments, ablations, generation diagnostics and latency runner |
 | [tests](tests/) | Regression tests, provider stubs, API contracts and score replay |
 | [results](results/) | Historical and current ledgers, summaries and fixed diagnostic examples |
+
+## Verify the latest evidence
+
+Run `python -m benchmarks.validation check` to re-score the saved 130 cases. Run `python -m benchmarks.pool_stress` to check the expanded candidate study. For model-based recomputation use the [full protocol](docs/VALIDATION-REPORT.md#reproduce-or-challenge). The benchmark page showcases earlier studies. This newer comparison is available in the repository.
+
+The next useful test is on independent domain documents, including wrong entities and conflicting dates, with a learned reranker under the same budget. Defer larger infrastructure until that test identifies a need.
 
 ## Project history
 

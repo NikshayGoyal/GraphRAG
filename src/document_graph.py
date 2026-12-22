@@ -42,9 +42,9 @@ PATTERNS[:0] = [('owns','owns',False,False),('owns','is owned by',True,False),
 COMPILED = [(p, re.compile(r"^(?:" + r"(?i:the)\s+)?" + r"(" + NAME + r")\s+(?i:" + r + r")\s+(?:(?i:the)\s+)?(" + NAME + (r"|" + PRODUCT if lower else "") + r")\s*[.!]?$"), rev, lower)
             for p,r,rev,lower in PATTERNS]
 NEGATIVE = [
-    ('owns', r'does not own|doesn\'t own|no longer owns',False),
+    ('owns', r'does not own|never owns|no longer owns',False),
     ('owns', r'is not owned by|is no longer owned by',True),
-    ('operates',r'does not operate|doesn\'t operate|no longer operates',False),
+    ('operates',r'does not operate|never operates|no longer operates',False),
     ('operates',r'is not operated by|is no longer operated by',True),
     ('depends_on_water_from',r'does not depend on water from|no longer depends on water from',False),
     ('located_in',r'is not located in|is not based in',False),
@@ -75,6 +75,10 @@ def sentences(text):
     # Keep exact source substrings (including punctuation); never reconstruct a quote.
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+|\n+",text) if s.strip()]
 
+# Normalize only the negative grammar. Do not rewrite evidence or citations.
+CONTRACTIONS = re.compile(r"\b(does|is|did|was)n['\u2019]t\b", re.I)
+
+
 def local_extract(chunk, page_text=None):
     text = chunk['text']
     entities, relations, denied = {}, [], []
@@ -94,8 +98,9 @@ def local_extract(chunk, page_text=None):
                 and not re.match(r"[ \t\r]*\n", page_text[end:])):
             pieces = pieces[:-1]
     for sentence in pieces:
+        negative_text = CONTRACTIONS.sub(r"\1 not", sentence)
         for p,regex,reverse in NEG_COMPILED:
-            match = regex.fullmatch(sentence)
+            match = regex.fullmatch(negative_text)
             if match:
                 a,b=match.groups()
                 if reverse: a,b=b,a

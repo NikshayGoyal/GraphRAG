@@ -1,0 +1,351 @@
+{
+  "3": {
+    "n": 10,
+    "methods": {
+      "bm25": {
+        "complete": 1,
+        "complete3": 1,
+        "recall": 0.5,
+        "mean_chars": 2668.8
+      },
+      "tfidf": {
+        "complete": 1,
+        "complete3": 1,
+        "recall": 0.4666666666666667,
+        "mean_chars": 2585.5
+      },
+      "dense": {
+        "complete": 0,
+        "complete3": 0,
+        "recall": 0.4333333333333333,
+        "mean_chars": 3108.7
+      },
+      "rrf": {
+        "complete": 1,
+        "complete3": 0,
+        "recall": 0.5333333333333333,
+        "mean_chars": 3000.6
+      },
+      "feedback": {
+        "complete": 0,
+        "complete3": 0,
+        "recall": 0.5333333333333333,
+        "mean_chars": 2951.1
+      },
+      "no_links": {
+        "complete": 3,
+        "complete3": 1,
+        "recall": 0.6666666666666666,
+        "mean_chars": 3029.6
+      },
+      "permuted": {
+        "complete": 1,
+        "complete3": 0,
+        "recall": 0.5,
+        "mean_chars": 2687
+      },
+      "full_only": {
+        "complete": 4,
+        "complete3": 2,
+        "recall": 0.6333333333333333,
+        "mean_chars": 3176.9
+      },
+      "lexical_graph": {
+        "complete": 3,
+        "complete3": 2,
+        "recall": 0.6666666666666666,
+        "mean_chars": 2819.5
+      },
+      "iterative": {
+        "complete": 4,
+        "complete3": 2,
+        "recall": 0.7,
+        "mean_chars": 3018.5
+      }
+    },
+    "missing": [
+      4,
+      3,
+      3,
+      0
+    ],
+    "arcs": 810,
+    "joined": 10,
+    "joined_complete": 4,
+    "iterative_minus": {
+      "bm25": {
+        "wins": 3,
+        "losses": 0,
+        "ties": 7,
+        "delta_pp": 30.0,
+        "ci95_pp": [
+          0.0,
+          60.0
+        ],
+        "exact_p": 0.25
+      },
+      "tfidf": {
+        "wins": 3,
+        "losses": 0,
+        "ties": 7,
+        "delta_pp": 30.0,
+        "ci95_pp": [
+          0.0,
+          60.0
+        ],
+        "exact_p": 0.25
+      },
+      "dense": {
+        "wins": 4,
+        "losses": 0,
+        "ties": 6,
+        "delta_pp": 40.0,
+        "ci95_pp": [
+          10.0,
+          70.0
+        ],
+        "exact_p": 0.125
+      },
+      "rrf": {
+        "wins": 3,
+        "losses": 0,
+        "ties": 7,
+        "delta_pp": 30.0,
+        "ci95_pp": [
+          0.0,
+          60.0
+        ],
+        "exact_p": 0.25
+      },
+      "feedback": {
+        "wins": 4,
+        "losses": 0,
+        "ties": 6,
+        "delta_pp": 40.0,
+        "ci95_pp": [
+          10.0,
+          70.0
+        ],
+        "exact_p": 0.125
+      },
+      "no_links": {
+        "wins": 2,
+        "losses": 1,
+        "ties": 7,
+        "delta_pp": 10.0,
+        "ci95_pp": [
+          -20.0,
+          40.0
+        ],
+        "exact_p": 1.0
+      },
+      "permuted": {
+        "wins": 3,
+        "losses": 0,
+        "ties": 7,
+        "delta_pp": 30.0,
+        "ci95_pp": [
+          0.0,
+          60.0
+        ],
+        "exact_p": 0.25
+      },
+      "full_only": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 8,
+        "delta_pp": 0,
+        "ci95_pp": [
+          -30.0,
+          30.0
+        ],
+        "exact_p": 1.0
+      },
+      "lexical_graph": {
+        "wins": 2,
+        "losses": 1,
+        "ties": 7,
+        "delta_pp": 10.0,
+        "ci95_pp": [
+          -20.0,
+          40.0
+        ],
+        "exact_p": 1.0
+      }
+    }
+  },
+  "2": {
+    "n": 120,
+    "methods": {
+      "bm25": {
+        "complete": 40,
+        "complete3": 24,
+        "recall": 0.6,
+        "mean_chars": 2464.1
+      },
+      "tfidf": {
+        "complete": 38,
+        "complete3": 23,
+        "recall": 0.6125,
+        "mean_chars": 2300.525
+      },
+      "dense": {
+        "complete": 42,
+        "complete3": 22,
+        "recall": 0.6541666666666667,
+        "mean_chars": 2695.3166666666666
+      },
+      "rrf": {
+        "complete": 37,
+        "complete3": 24,
+        "recall": 0.625,
+        "mean_chars": 2679.3416666666667
+      },
+      "feedback": {
+        "complete": 46,
+        "complete3": 34,
+        "recall": 0.6541666666666667,
+        "mean_chars": 2597.491666666667
+      },
+      "no_links": {
+        "complete": 43,
+        "complete3": 27,
+        "recall": 0.6458333333333334,
+        "mean_chars": 2574.725
+      },
+      "permuted": {
+        "complete": 35,
+        "complete3": 25,
+        "recall": 0.6125,
+        "mean_chars": 2436.725
+      },
+      "full_only": {
+        "complete": 81,
+        "complete3": 66,
+        "recall": 0.8083333333333333,
+        "mean_chars": 2598.975
+      },
+      "lexical_graph": {
+        "complete": 80,
+        "complete3": 68,
+        "recall": 0.7958333333333333,
+        "mean_chars": 2514.358333333333
+      },
+      "iterative": {
+        "complete": 85,
+        "complete3": 71,
+        "recall": 0.8291666666666667,
+        "mean_chars": 2615.0833333333335
+      }
+    },
+    "missing": [
+      85,
+      29,
+      6
+    ],
+    "arcs": 7179,
+    "joined": 98,
+    "joined_complete": 78,
+    "iterative_minus": {
+      "bm25": {
+        "wins": 54,
+        "losses": 9,
+        "ties": 57,
+        "delta_pp": 37.5,
+        "ci95_pp": [
+          26.666666666666668,
+          48.333333333333336
+        ],
+        "exact_p": 6.108279451688681e-09
+      },
+      "tfidf": {
+        "wins": 53,
+        "losses": 6,
+        "ties": 61,
+        "delta_pp": 39.166666666666664,
+        "ci95_pp": [
+          28.333333333333332,
+          49.166666666666664
+        ],
+        "exact_p": 1.7539187463500028e-10
+      },
+      "dense": {
+        "wins": 47,
+        "losses": 4,
+        "ties": 69,
+        "delta_pp": 35.833333333333336,
+        "ci95_pp": [
+          25.833333333333332,
+          45.833333333333336
+        ],
+        "exact_p": 2.4163071543625847e-10
+      },
+      "rrf": {
+        "wins": 52,
+        "losses": 4,
+        "ties": 64,
+        "delta_pp": 40.0,
+        "ci95_pp": [
+          30.0,
+          50.0
+        ],
+        "exact_p": 1.1008055578187737e-11
+      },
+      "feedback": {
+        "wins": 43,
+        "losses": 4,
+        "ties": 73,
+        "delta_pp": 32.5,
+        "ci95_pp": [
+          23.312500000000018,
+          41.666666666666664
+        ],
+        "exact_p": 2.781192165457469e-09
+      },
+      "no_links": {
+        "wins": 46,
+        "losses": 4,
+        "ties": 70,
+        "delta_pp": 35.0,
+        "ci95_pp": [
+          25.833333333333332,
+          44.166666666666664
+        ],
+        "exact_p": 4.461782054931973e-10
+      },
+      "permuted": {
+        "wins": 55,
+        "losses": 5,
+        "ties": 60,
+        "delta_pp": 41.66666666666667,
+        "ci95_pp": [
+          31.666666666666668,
+          51.666666666666664
+        ],
+        "exact_p": 1.0382663478969434e-11
+      },
+      "full_only": {
+        "wins": 6,
+        "losses": 2,
+        "ties": 112,
+        "delta_pp": 3.3333333333333335,
+        "ci95_pp": [
+          -0.8333333333333334,
+          8.333333333333334
+        ],
+        "exact_p": 0.2890625
+      },
+      "lexical_graph": {
+        "wins": 12,
+        "losses": 7,
+        "ties": 101,
+        "delta_pp": 4.166666666666666,
+        "ci95_pp": [
+          -3.3333333333333335,
+          11.666666666666666
+        ],
+        "exact_p": 0.359283447265625
+      }
+    }
+  }
+}

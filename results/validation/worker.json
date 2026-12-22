@@ -1,0 +1,174 @@
+{
+  "before": [
+    {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.12.16",
+      "5": {
+        "build_ms": 2.315453,
+        "first_ms": 10.292,
+        "calls": 60,
+        "p50_ms": 2.118496,
+        "p95_ms": 2.71069325,
+        "digest": "473aefd3d972b7486933f6879753427717875b4e9e95b9103628eedc613dea7e"
+      },
+      "20": {
+        "build_ms": 5.8979,
+        "first_ms": 11.219995,
+        "calls": 60,
+        "p50_ms": 4.2453955,
+        "p95_ms": 5.942493199999996,
+        "digest": "95fab0c12e9501a4b55003243bdc2c8ab7249e0cb0b84f67b047735ca6edbd6b"
+      },
+      "80": {
+        "build_ms": 31.027335,
+        "first_ms": 31.093685,
+        "calls": 60,
+        "p50_ms": 13.59046,
+        "p95_ms": 24.0975795,
+        "digest": "d3858bff60b29ec132601d23264b0c6e7bc6e943566d85dbe0af7a1011f37cbe"
+      }
+    },
+    {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.12.16",
+      "5": {
+        "build_ms": 2.046839,
+        "first_ms": 8.572592,
+        "calls": 60,
+        "p50_ms": 2.1831635,
+        "p95_ms": 4.644771899999999,
+        "digest": "473aefd3d972b7486933f6879753427717875b4e9e95b9103628eedc613dea7e"
+      },
+      "20": {
+        "build_ms": 4.642672,
+        "first_ms": 13.292492,
+        "calls": 60,
+        "p50_ms": 4.2949345,
+        "p95_ms": 6.753826049999997,
+        "digest": "95fab0c12e9501a4b55003243bdc2c8ab7249e0cb0b84f67b047735ca6edbd6b"
+      },
+      "80": {
+        "build_ms": 35.125417,
+        "first_ms": 30.437896,
+        "calls": 60,
+        "p50_ms": 13.0970365,
+        "p95_ms": 15.45418395,
+        "digest": "d3858bff60b29ec132601d23264b0c6e7bc6e943566d85dbe0af7a1011f37cbe"
+      }
+    },
+    {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.12.16",
+      "5": {
+        "build_ms": 2.09139,
+        "first_ms": 6.937244,
+        "calls": 60,
+        "p50_ms": 1.9152205,
+        "p95_ms": 2.2877405499999997,
+        "digest": "473aefd3d972b7486933f6879753427717875b4e9e95b9103628eedc613dea7e"
+      },
+      "20": {
+        "build_ms": 4.911323,
+        "first_ms": 10.815776,
+        "calls": 60,
+        "p50_ms": 4.264813,
+        "p95_ms": 6.651116699999998,
+        "digest": "95fab0c12e9501a4b55003243bdc2c8ab7249e0cb0b84f67b047735ca6edbd6b"
+      },
+      "80": {
+        "build_ms": 39.331968,
+        "first_ms": 30.926249,
+        "calls": 60,
+        "p50_ms": 14.403794,
+        "p95_ms": 21.86907905,
+        "digest": "d3858bff60b29ec132601d23264b0c6e7bc6e943566d85dbe0af7a1011f37cbe"
+      }
+    }
+  ],
+  "after": [
+    {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.12.16",
+      "5": {
+        "build_ms": 1.959584,
+        "first_ms": 5.430687,
+        "calls": 60,
+        "p50_ms": 0.766296,
+        "p95_ms": 1.0556169499999999,
+        "digest": "473aefd3d972b7486933f6879753427717875b4e9e95b9103628eedc613dea7e"
+      },
+      "20": {
+        "build_ms": 4.59371,
+        "first_ms": 6.943158,
+        "calls": 60,
+        "p50_ms": 1.0456805,
+        "p95_ms": 2.81774615,
+        "digest": "95fab0c12e9501a4b55003243bdc2c8ab7249e0cb0b84f67b047735ca6edbd6b"
+      },
+      "80": {
+        "build_ms": 28.498816,
+        "first_ms": 18.223662,
+        "calls": 60,
+        "p50_ms": 3.892747,
+        "p95_ms": 5.60260175,
+        "digest": "d3858bff60b29ec132601d23264b0c6e7bc6e943566d85dbe0af7a1011f37cbe"
+      }
+    },
+    {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.12.16",
+      "5": {
+        "build_ms": 2.016669,
+        "first_ms": 5.795214,
+        "calls": 60,
+        "p50_ms": 0.776887,
+        "p95_ms": 0.9863506999999996,
+        "digest": "473aefd3d972b7486933f6879753427717875b4e9e95b9103628eedc613dea7e"
+      },
+      "20": {
+        "build_ms": 5.175715,
+        "first_ms": 6.607635,
+        "calls": 60,
+        "p50_ms": 1.087709,
+        "p95_ms": 3.3280295,
+        "digest": "95fab0c12e9501a4b55003243bdc2c8ab7249e0cb0b84f67b047735ca6edbd6b"
+      },
+      "80": {
+        "build_ms": 29.43374,
+        "first_ms": 17.638282,
+        "calls": 60,
+        "p50_ms": 3.810769,
+        "p95_ms": 4.29239165,
+        "digest": "d3858bff60b29ec132601d23264b0c6e7bc6e943566d85dbe0af7a1011f37cbe"
+      }
+    },
+    {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.12.16",
+      "5": {
+        "build_ms": 2.605678,
+        "first_ms": 6.552633,
+        "calls": 60,
+        "p50_ms": 0.9235485,
+        "p95_ms": 1.2804776999999996,
+        "digest": "473aefd3d972b7486933f6879753427717875b4e9e95b9103628eedc613dea7e"
+      },
+      "20": {
+        "build_ms": 5.386269,
+        "first_ms": 7.813368,
+        "calls": 60,
+        "p50_ms": 1.242874,
+        "p95_ms": 3.57561065,
+        "digest": "95fab0c12e9501a4b55003243bdc2c8ab7249e0cb0b84f67b047735ca6edbd6b"
+      },
+      "80": {
+        "build_ms": 34.295608,
+        "first_ms": 21.545746,
+        "calls": 60,
+        "p50_ms": 4.892501,
+        "p95_ms": 7.5828925499999995,
+        "digest": "d3858bff60b29ec132601d23264b0c6e7bc6e943566d85dbe0af7a1011f37cbe"
+      }
+    }
+  ]
+}
