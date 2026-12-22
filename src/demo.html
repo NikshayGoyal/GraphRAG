@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-page="$page">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>$page · GraphRAG Engine</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('gr-theme')||'dark'}catch{}</script>
+<style>$css</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="company" viewBox="0 0 24 24"><path d="M2 21h20M4 21V3h11v18m0-13h5v13M7 7h1m3 0h1m-5 4h1m3 0h1m-5 4h1m3 0h1M9 21v-3" /></symbol>
+<symbol id="plant" viewBox="0 0 24 24"><path d="M2 21V3h4l1 9 7-5v5l8-5v14zM6 17h2m3 0h2m3 0h2"/></symbol>
+<symbol id="water" viewBox="0 0 24 24"><path d="M12 2Q4 11 5 15a7 7 0 0 0 14 0Q20 11 12 2ZM9 15q0 2 2 3"/></symbol>
+<symbol id="place" viewBox="0 0 24 24"><path d="M12 22Q4 14 4 10a8 8 0 0 1 16 0q0 4-8 12Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="risk" viewBox="0 0 24 24"><path d="M12 3 1 21h22ZM12 10v4m0 3v1"/></symbol>
+
+<symbol id="stack" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="network" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="m10 8-4 7M14 8l4 7M8 18h8"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5m-10 4h6m-6 4h6"/></symbol>
+<symbol id="icon-expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+<symbol id="icon-fit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v6m0 8v6M2 12h6m8 0h6"/></symbol>
+</defs></svg>
+<header><nav>
+<a class="brand" href="/explore"><svg viewBox="0 0 40 40" aria-hidden="true">
+<g stroke="#a78bff" stroke-width="2" fill="none">
+<ellipse cx="20" cy="20" rx="18" ry="7" transform="rotate(42 20 20)"/>
+<ellipse cx="20" cy="20" rx="18" ry="7" transform="rotate(-42 20 20)"/>
+</g><circle cx="20" cy="20" r="4" fill="#ad92ff"/><circle cx="32" cy="9" r="3" fill="#50e5d0"/></svg>GraphRAG <span>Engine</span></a>
+<a href="/explore" class="explore">Public Graph</a><a href="/documents" class="documents-nav">Document Intelligence</a><a href="/benchmarks" class="bench">Benchmark Lab</a>
+<div class="links"><a href="/docs">API docs <svg><use href="#out"/></svg></a>
+<span class="foot">Local workspace</span>
+<button id="theme" title="Switch theme" aria-label="Switch theme"><svg><use href="#sun"/></svg></button></div>
+</nav></header>
+<main>$content</main>
+<dialog id="reader"><form method="dialog"><button aria-label="Close">×</button></form>
+<div class="label">Sample library</div><h2>Fictional reports</h2><div id="reports">$reports</div></dialog>
+<script>$js</script>
+</body></html>

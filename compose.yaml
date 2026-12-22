@@ -1,0 +1,17 @@
+services:
+  graphrag:
+    build: .
+    container_name: graphrag-engine-local
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.1-flash-lite}
+      GRAPHRAG_API_TOKEN: ${GRAPHRAG_API_TOKEN:-}
+    volumes:
+      - graphrag_local_data:/app/output
+      - ./cache/minilm:/app/cache/minilm:ro
+    restart: unless-stopped
+
+volumes:
+  graphrag_local_data:

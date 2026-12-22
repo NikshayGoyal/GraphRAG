@@ -1,0 +1,17 @@
+{
+  "seed": 2026121704,
+  "dataset_sha256": "8cab31d56a3a1c4ef491b205a8dab3f1ac9c66e472098c6cf1de4e20294f7a4a",
+  "pair_ids": [
+    "2hop__31326_31270",
+    "2hop__66167_90991",
+    "3hop1__848113_15840_36014",
+    "3hop1__146155_131905_41948",
+    "4hop2__567956_14670_8987_8529",
+    "4hop1__324759_378185_282674_759393"
+  ],
+  "excluded_pair_count": 762,
+  "expected_contexts": 12,
+  "max_requests": 36,
+  "mode": "Iterative graph",
+  "scope": "New paired MuSiQue-Full dev contexts; no gold in provider prompts. Human review required."
+}

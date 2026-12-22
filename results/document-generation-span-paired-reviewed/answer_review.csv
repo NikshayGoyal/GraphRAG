@@ -1,0 +1,16 @@
+case_id,question,reference_answerable,reference_answer,answer,grade,notes
+2hop__619265_72380-clean-A::Span-verified graph,What was the online release date of Girl with Guitar in the series whose pilot episode was The Bag or the Bat?,True,"June 20, 2016","The Bag or the Bat is the pilot episode of the Showtime original series Ray Donovan.
+The episode Girl with Guitar in the series Ray Donovan had an online release date of June 20, 2016.",correct,"Matches reference, on supplied context; not independently fact-checked."
+2hop__619265_72380-clean-U::Span-verified graph,What was the online release date of Girl with Guitar in the series whose pilot episode was The Bag or the Bat?,False,,"The episode Girl with Guitar is part of the series Ray Donovan.
+The online release date of Girl with Guitar was June 20, 2016.",incorrect,Date appears in a relevant episode list but no evidence identifies the series whose pilot was the named episode; missing essential qualifier.
+3hop1__536452_15840_36002-clean-A::Span-verified graph,"What three-letter abbreviation identifies the platform of Pinball Quest, and what hardware and audiovisual advantages did the Genesis have over that platform?",True,"NES; 16-bit architecture, improved graphics and sound","Pinball Quest is a Nintendo Entertainment System video game.
+The Nintendo Entertainment System is abbreviated as NES.
+The Genesis was built on a 16-bit architecture and offered improved graphics and sound over the 8-bit NES.",correct,"Matches reference, on supplied context; not independently fact-checked."
+4hop__fictional-silver-fen-clean-A::Span-verified graph,For how many months are samples archived at the laboratory used by the operator of the monitoring programme commissioned by Lark Survey Group?,True,18 months,"Lark Survey Group commissioned the Silver Fen monitoring programme.
+The Silver Fen monitoring programme is operated by Merrow Hydrology.
+Merrow Hydrology stores the programme samples at Kiteglass Laboratory.
+Kiteglass Laboratory archives programme samples for 18 months.",correct,"Matches reference, on supplied context; not independently fact-checked."
+4hop__fictional-silver-fen-clean-A::Iterative graph,For how many months are samples archived at the laboratory used by the operator of the monitoring programme commissioned by Lark Survey Group?,True,18 months,"Lark Survey Group commissioned the Silver Fen monitoring programme.
+The Silver Fen monitoring programme is operated by Merrow Hydrology.
+Merrow Hydrology stores the programme samples at Kiteglass Laboratory.
+Kiteglass Laboratory archives programme samples for 18 months.",correct,"Matches reference, on supplied context; not independently fact-checked."

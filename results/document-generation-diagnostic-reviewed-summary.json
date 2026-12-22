@@ -1,0 +1,47 @@
+{
+  "scope": "AI-assisted source review of the original fixed-context diagnostic; dataset answerable labels retained; no independent human adjudication.",
+  "model": "gemini-3.1-flash-lite",
+  "contexts": 12,
+  "provider_calls": 15,
+  "provider_errors": 0,
+  "run_sha256": "9b213a68f809a48514e6a8c5839920f9964aed68a3c3144a4bfb3b4d6baa74f0",
+  "groups": {
+    "replay_retrieved": {
+      "contexts": 6,
+      "answered": 0,
+      "correct": 0,
+      "fully_grounded": 0,
+      "rejection_codes": {
+        "model_abstained": 1,
+        "numeric_mismatch": 1,
+        "orphan_claim": 1,
+        "bridge_not_shared": 1,
+        "final_target_missing": 1,
+        "requirements_unmet": 1
+      }
+    },
+    "annotated_gold_oracle": {
+      "contexts": 6,
+      "answered": 2,
+      "correct": 2,
+      "fully_grounded": 1,
+      "rejection_codes": {
+        "accepted": 2,
+        "final_target_missing": 1,
+        "bridge_not_shared": 1,
+        "model_abstained": 1,
+        "quote_not_verbatim": 1
+      }
+    }
+  },
+  "local_validation_rejections": 7,
+  "model_abstentions": 2,
+  "semantic_review_rejections": 1,
+  "reviewed_claims": 6,
+  "supported_claims": 4,
+  "uncertain_claims": 2,
+  "reviewed_citations": 7,
+  "supported_citations": 4,
+  "uncertain_citations": 3,
+  "note": "At least three gold question/reference pairs have substantive qualification or relationship gaps. No unanswerable cases; no population accuracy or hallucination estimate. New span generator untested live."
+}

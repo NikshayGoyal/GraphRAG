@@ -1,0 +1,58 @@
+{
+  "original_sha256": "b0687c52854258bccd3236d04cca4704cc791653de0ff9ce50309651bb9e8633",
+  "historical_non_timing_rows_matched": 120,
+  "new_pre_post_ranked_lists_matched": 600,
+  "hotpot_replay": [
+    "Questions=1000 edges=3966",
+    "TF-IDF baseline n=1000 seed=43 k=2 Recall=64.25% Complete=34.30% Mean latency=2.18 ms",
+    "Graph + text n=1000 seed=43 k=2 Recall=65.80% Complete=37.00% Mean latency=3.06 ms",
+    "TF-IDF baseline n=1000 seed=43 k=3 Recall=73.80% Complete=51.00% Mean latency=2.36 ms",
+    "Graph + text n=1000 seed=43 k=3 Recall=75.85% Complete=54.30% Mean latency=2.86 ms",
+    "TF-IDF baseline n=1000 seed=43 k=5 Recall=84.25% Complete=69.60% Mean latency=2.43 ms",
+    "Graph + text n=1000 seed=43 k=5 Recall=90.15% Complete=81.00% Mean latency=3.13 ms"
+  ],
+  "timings": [
+    {
+      "queries": 60,
+      "calls": 300,
+      "median_ms": 15.811799,
+      "p95_ms": 23.7148924,
+      "selection_hash": "1c258f2e951439b3d1a29a7dd4773cce5639ad3f7c6a15f50c7e6424b3b320af",
+      "build": "baseline"
+    },
+    {
+      "queries": 60,
+      "calls": 300,
+      "median_ms": 2.300027,
+      "p95_ms": 4.3726628000000005,
+      "selection_hash": "1c258f2e951439b3d1a29a7dd4773cce5639ad3f7c6a15f50c7e6424b3b320af",
+      "build": "updated"
+    },
+    {
+      "queries": 60,
+      "calls": 300,
+      "median_ms": 2.6034870000000003,
+      "p95_ms": 4.4855488,
+      "selection_hash": "1c258f2e951439b3d1a29a7dd4773cce5639ad3f7c6a15f50c7e6424b3b320af",
+      "build": "updated"
+    },
+    {
+      "queries": 60,
+      "calls": 300,
+      "median_ms": 19.0652265,
+      "p95_ms": 32.138089050000005,
+      "selection_hash": "1c258f2e951439b3d1a29a7dd4773cce5639ad3f7c6a15f50c7e6424b3b320af",
+      "build": "baseline"
+    }
+  ],
+  "scope": "Warm lexical fallback, five repeats per question excluding index creation and graph initialization. See docs/AUDIT.md",
+  "hotpot_post": [
+    "Questions=1000 edges=3966",
+    "TF-IDF baseline n=1000 seed=43 k=2 Recall=64.25% Complete=34.30% Mean latency=2.22 ms",
+    "Graph + text n=1000 seed=43 k=2 Recall=65.80% Complete=37.00% Mean latency=3.03 ms",
+    "TF-IDF baseline n=1000 seed=43 k=3 Recall=73.80% Complete=51.00% Mean latency=2.62 ms",
+    "Graph + text n=1000 seed=43 k=3 Recall=75.85% Complete=54.30% Mean latency=3.23 ms",
+    "TF-IDF baseline n=1000 seed=43 k=5 Recall=84.25% Complete=69.60% Mean latency=2.97 ms",
+    "Graph + text n=1000 seed=43 k=5 Recall=90.15% Complete=81.00% Mean latency=3.04 ms"
+  ]
+}

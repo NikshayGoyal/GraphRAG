@@ -1,0 +1,33 @@
+{
+  "scope": "Operational diagnostics only; answer/citation correctness requires review.",
+  "groups": {
+    "Iterative graph": {
+      "contexts": 12,
+      "answered": 1,
+      "abstained": 11,
+      "errors": 0,
+      "provider_requests": 13,
+      "rejection_codes": {
+        "orphan_claim": 2,
+        "model_abstained": 4,
+        "bridge_not_shared": 4,
+        "quote_not_verbatim": 1,
+        "accepted": 1
+      }
+    },
+    "Span-verified graph": {
+      "contexts": 12,
+      "answered": 4,
+      "abstained": 8,
+      "errors": 0,
+      "provider_requests": 16,
+      "rejection_codes": {
+        "bridge_not_shared": 2,
+        "model_abstained": 3,
+        "accepted": 4,
+        "orphan_claim": 2,
+        "quote_length": 1
+      }
+    }
+  }
+}

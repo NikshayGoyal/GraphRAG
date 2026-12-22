@@ -1,0 +1,7 @@
+case_id,question,reference_answerable,reference_answer,answer,grade,notes
+2hop__31326_31270-A-oracle::Iterative graph,What is the distance in miles from Nashville to the place where Hemlock Semiconductor produces electronic components?,True,45,"Hemlock Semiconductor operates a polysilicon production facility in Clarksville.
+Clarksville is located 45 miles from Nashville.
+The distance from Nashville to the Hemlock Semiconductor facility in Clarksville is 45 miles.",correct,"Matches dataset reference 45; city-level approximate distance, not independently verified exact facility distance."
+3hop1__848113_15840_36014-A-oracle::Iterative graph,What was Nintendo's limit on games per developer per year on the abbreviation of the platform of Star Voyager?,True,five,"Star Voyager is a game for the Nintendo Entertainment System.
+The Nintendo Entertainment System is abbreviated as NES.
+During the NES era, Nintendo limited each third-party developer to five games per year.",correct,Matches dataset reference five games per third-party developer per year.

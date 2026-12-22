@@ -1,0 +1,5 @@
+Questions: 1000
+Total graph edges: 3966
+k=2 | Recall=65.80% | Complete=37.00% | Mean latency=5.06 ms
+k=3 | Recall=75.85% | Complete=54.30% | Mean latency=5.32 ms
+k=5 | Recall=90.15% | Complete=81.00% | Mean latency=4.86 ms

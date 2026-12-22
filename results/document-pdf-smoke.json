@@ -1,0 +1,10 @@
+{
+  "case_id": "2hop__411091_625230",
+  "pdf_pages": 20,
+  "indexed_chunks": 22,
+  "evidence_count": 5,
+  "all_cited_passages_locatable": true,
+  "semantic_status": "MiniLM active",
+  "reasoning_status": "unsupported",
+  "scope": "PDF generated from a previously used MuSiQue pilot context; not original published research PDF or a held-out accuracy test."
+}

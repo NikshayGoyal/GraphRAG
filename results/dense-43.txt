@@ -1,0 +1,3 @@
+TF-IDF baseline seed=43 n=1000 Recall@5=84.25% Complete@5=69.60%
+Graph + text seed=43 n=1000 Recall@5=90.15% Complete@5=81.00%
+MiniLM seed=43 n=1000 Recall@5=82.60% Complete@5=67.10%

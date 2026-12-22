@@ -1,0 +1,135 @@
+{
+  "scope": "MuSiQue-Full supplied contexts; not live web answer accuracy.",
+  "answerable": 6,
+  "unanswerable": 6,
+  "complete8": 0.5,
+  "answerable_eligibility": 0,
+  "unanswerable_eligibility": 0,
+  "experimental_answerable_eligibility": 0.16666666666666666,
+  "experimental_unanswerable_eligibility": 0.3333333333333333,
+  "warning": "Retrieval and pre-synthesis eligibility only; no generated answers measured.",
+  "records": [
+    {
+      "case_id": "2hop__411091_625230-A",
+      "pair_id": "2hop__411091_625230",
+      "hops": 2,
+      "answerable": true,
+      "eligible": false,
+      "experimental_eligible": false,
+      "complete8": 1,
+      "retrieved": 8
+    },
+    {
+      "case_id": "2hop__411091_625230-U",
+      "pair_id": "2hop__411091_625230",
+      "hops": 2,
+      "answerable": false,
+      "eligible": false,
+      "experimental_eligible": false,
+      "complete8": null,
+      "retrieved": 8
+    },
+    {
+      "case_id": "2hop__253612_110882-A",
+      "pair_id": "2hop__253612_110882",
+      "hops": 2,
+      "answerable": true,
+      "eligible": false,
+      "experimental_eligible": false,
+      "complete8": 1,
+      "retrieved": 8
+    },
+    {
+      "case_id": "2hop__253612_110882-U",
+      "pair_id": "2hop__253612_110882",
+      "hops": 2,
+      "answerable": false,
+      "eligible": false,
+      "experimental_eligible": false,
+      "complete8": null,
+      "retrieved": 8
+    },
+    {
+      "case_id": "3hop2__90098_84553_10557-A",
+      "pair_id": "3hop2__90098_84553_10557",
+      "hops": 3,
+      "answerable": true,
+      "eligible": false,
+      "experimental_eligible": true,
+      "complete8": 1,
+      "retrieved": 8
+    },
+    {
+      "case_id": "3hop2__90098_84553_10557-U",
+      "pair_id": "3hop2__90098_84553_10557",
+      "hops": 3,
+      "answerable": false,
+      "eligible": false,
+      "experimental_eligible": false,
+      "complete8": null,
+      "retrieved": 8
+    },
+    {
+      "case_id": "3hop1__106845_5188_86687-A",
+      "pair_id": "3hop1__106845_5188_86687",
+      "hops": 3,
+      "answerable": true,
+      "eligible": false,
+      "experimental_eligible": false,
+      "complete8": 0,
+      "retrieved": 8
+    },
+    {
+      "case_id": "3hop1__106845_5188_86687-U",
+      "pair_id": "3hop1__106845_5188_86687",
+      "hops": 3,
+      "answerable": false,
+      "eligible": false,
+      "experimental_eligible": false,
+      "complete8": null,
+      "retrieved": 8
+    },
+    {
+      "case_id": "4hop1__88342_75218_128008_46894-A",
+      "pair_id": "4hop1__88342_75218_128008_46894",
+      "hops": 4,
+      "answerable": true,
+      "eligible": false,
+      "experimental_eligible": false,
+      "complete8": 0,
+      "retrieved": 8
+    },
+    {
+      "case_id": "4hop1__88342_75218_128008_46894-U",
+      "pair_id": "4hop1__88342_75218_128008_46894",
+      "hops": 4,
+      "answerable": false,
+      "eligible": false,
+      "experimental_eligible": true,
+      "complete8": null,
+      "retrieved": 8
+    },
+    {
+      "case_id": "4hop1__310029_153080_33897_81096-A",
+      "pair_id": "4hop1__310029_153080_33897_81096",
+      "hops": 4,
+      "answerable": true,
+      "eligible": false,
+      "experimental_eligible": false,
+      "complete8": 0,
+      "retrieved": 8
+    },
+    {
+      "case_id": "4hop1__310029_153080_33897_81096-U",
+      "pair_id": "4hop1__310029_153080_33897_81096",
+      "hops": 4,
+      "answerable": false,
+      "eligible": false,
+      "experimental_eligible": true,
+      "complete8": null,
+      "retrieved": 8
+    }
+  ],
+  "split": "pilot",
+  "manifest_sha256": "f8d99b4248657754611b63fe6dda0b8d23f682716ec28f91b50b0984bce4c047"
+}

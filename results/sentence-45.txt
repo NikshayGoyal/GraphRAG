@@ -1,0 +1,2 @@
+Graph + text n=1000 seed=45 k=10 Recall=81.50% Complete=62.70%
+TF-IDF n=1000 seed=45 k=10 Recall=79.08% Complete=56.30%

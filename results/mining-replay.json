@@ -1,0 +1,29 @@
+{
+  "mode": "replay",
+  "expected_edges": 4,
+  "extracted_edges": 4,
+  "matched_edges": 3,
+  "missing": [
+    [
+      "SEASONAL DROUGHT",
+      "threatens",
+      "COPPER PRODUCTION"
+    ]
+  ],
+  "unexpected": [
+    [
+      "BLUE LAKE RESERVOIR",
+      "threatens",
+      "COPPER PRODUCTION"
+    ]
+  ],
+  "TF-IDF baseline": [
+    "risk_report.txt",
+    "mine_operations.txt"
+  ],
+  "Graph + text": [
+    "mine_operations.txt",
+    "risk_report.txt",
+    "water_supply.txt"
+  ]
+}

@@ -1,0 +1,1508 @@
+{
+  "version": "generation-diagnostics-v1",
+  "dataset_sha256": "8cab31d56a3a1c4ef491b205a8dab3f1ac9c66e472098c6cf1de4e20294f7a4a",
+  "pilot_upload_sha256": "b17a58cf21a7899e1530f5b7f821aae13733c89e8c4263226822aae297fe3675",
+  "scope": "AI-authored diagnostic suite, no provider calls during preparation. Original MuSiQue labels retained for oracle/replay; controlled paired suite uses rewritten questions and curated evidence (5 source-derived pairs + 1 fictional). Not hidden independent benchmark. Human adjudication pending.",
+  "previously_reserved_pair_count": 768,
+  "source_pair_ids": [
+    "2hop__29893_29898",
+    "2hop__619265_72380",
+    "3hop1__536452_15840_36002",
+    "3hop2__655849_467331_162182",
+    "4hop1__720201_153080_159767_81096"
+  ],
+  "diagnostic": [
+    {
+      "case_id": "2hop__31326_31270-A-retrieved",
+      "pair_id": "2hop__31326_31270",
+      "hops": 2,
+      "question": "What is the distance in miles from Nashville to the place where Hemlock Semiconductor produces electronic components?",
+      "reference_answerable": true,
+      "reference_answer": "45",
+      "reference_aliases": [],
+      "condition": "replay_retrieved",
+      "evidence": [
+        {
+          "id": "cdd03b902bcd1566592d69e8",
+          "document_id": "52b5dd269f568156f9076e4e",
+          "source": "context.pdf",
+          "page": 14,
+          "start_char": 0,
+          "end_char": 679,
+          "text": "Tennessee\n\nMajor corporations with headquarters in Tennessee include FedEx, AutoZone and International Paper, all based in Memphis; Pilot Corporation and Regal Entertainment Group, based in Knoxville; Eastman Chemical Company, based in Kingsport; the North American headquarters of Nissan Motor Company, based in Franklin; Hospital Corporation of America and Caterpillar Financial, based in Nashville; and Unum, based in Chattanooga. Tennessee is also the location of the Volkswagen factory in Chattanooga, a $2 billion polysilicon production facility by Wacker Chemie in Bradley County, and a $1.2 billion polysilicon production facility by Hemlock Semiconductor in Clarksville.",
+          "score": 1.2,
+          "reasons": [
+            "Original query / clause relevance 1.000",
+            "MiniLM cosine 0.554",
+            "New clause coverage"
+          ]
+        },
+        {
+          "id": "588aa298d8fd7abeb4317f4d",
+          "document_id": "52b5dd269f568156f9076e4e",
+          "source": "context.pdf",
+          "page": 4,
+          "start_char": 0,
+          "end_char": 615,
+          "text": "Chattanooga, Tennessee\n\nChattanooga is a city in the U.S. state of Tennessee, with a population of 177,571 in 2016. The fourth - largest Tennessee city, it is the seat of Hamilton County. Located in southeastern Tennessee, on the Tennessee River, served by multiple railroads and Interstate highways, Chattanooga is a transit hub. Chattanooga lies 120 miles (190 km) northwest of Atlanta, Georgia, 120 miles (190 km) southwest of Knoxville, Tennessee, 135 miles (217 km) southeast of Nashville, Tennessee, 120 miles (190 km) northeast of Huntsville, Alabama, and 148 miles (238 km) northeast of Birmingham, Alabama.",
+          "score": 1.748821,
+          "reasons": [
+            "Original query / clause relevance 0.773",
+            "MiniLM cosine 0.493",
+            "New clause coverage",
+            "Expanded frontier via chattanooga tennessee"
+          ]
+        },
+        {
+          "id": "56920a1be747a249c9e577ae",
+          "document_id": "52b5dd269f568156f9076e4e",
+          "source": "context.pdf",
+          "page": 5,
+          "start_char": 0,
+          "end_char": 515,
+          "text": "Nashville, Tennessee\n\nAs of 2017, Nashville has the largest metropolitan area in the state of Tennessee, spanning 13 counties and an estimated population of 1,903,045. The Nashville metropolitan statistical area encompasses 13 of 41 Middle Tennessee counties: Cannon, Cheatham, Davidson, Dickson, Hickman, Macon, Robertson, Rutherford, Smith, Sumner, Trousdale, Williamson, and Wilson. The 2017 population of the Nashville - Davidson -- Murfreesboro -- Columbia combined statistical area was estimated at 2,027,489.",
+          "score": 0.985383,
+          "reasons": [
+            "Original query / clause relevance 0.474",
+            "MiniLM cosine 0.380",
+            "Expanded frontier via nashville tennessee"
+          ]
+        },
+        {
+          "id": "54169a574a94ae23eef0d3cd",
+          "document_id": "52b5dd269f568156f9076e4e",
+          "source": "context.pdf",
+          "page": 11,
+          "start_char": 0,
+          "end_char": 336,
+          "text": "Nolensville, Tennessee\n\nNolensville is a town in Williamson County, Tennessee. The population was 5,861 at the 2010 census. It was established in 1797 by William Nolen, a veteran of the American Revolutionary War. Located in Middle Tennessee, it is about 22 miles southeast of Nashville, Tennessee. The town was re-incorporated in 1996.",
+          "score": 1.291262,
+          "reasons": [
+            "Original query / clause relevance 0.771",
+            "MiniLM cosine 0.526",
+            "Expanded frontier via nashville tennessee"
+          ]
+        },
+        {
+          "id": "4e39a13c8e8c66faf46361b1",
+          "document_id": "52b5dd269f568156f9076e4e",
+          "source": "context.pdf",
+          "page": 6,
+          "start_char": 0,
+          "end_char": 280,
+          "text": "WQQK\n\nWQQK (92-Q) is an Urban Adult Contemporary FM radio station broadcasting in the Nashville, Tennessee market on a frequency of 92.1 MHz. Its transmitter site is in Goodlettsville, Tennessee (its city of license), and its studios are located in Nashville's Music Row district.",
+          "score": 0.995731,
+          "reasons": [
+            "Original query / clause relevance 0.475",
+            "MiniLM cosine 0.418",
+            "Expanded frontier via nashville tennessee"
+          ]
+        }
+      ],
+      "audit_note": "Exact prior retrieved passages; no new ranking or planner."
+    },
+    {
+      "case_id": "2hop__31326_31270-A-oracle",
+      "pair_id": "2hop__31326_31270",
+      "hops": 2,
+      "question": "What is the distance in miles from Nashville to the place where Hemlock Semiconductor produces electronic components?",
+      "reference_answerable": true,
+      "reference_answer": "45",
+      "reference_aliases": [],
+      "condition": "annotated_gold_oracle",
+      "evidence": [
+        {
+          "id": "c2a5ec93e1f5bdc8feea0441",
+          "document_id": "52b5dd269f568156f9076e4e",
+          "source": "context.pdf",
+          "page": 9,
+          "start_char": 0,
+          "end_char": 649,
+          "text": "Tennessee\n\nThe capital is Nashville, though Knoxville, Kingston, and Murfreesboro have all served as state capitals in the past. Memphis has the largest population of any city in the state. Nashville's 13-county metropolitan area has been the state's largest since c. 1990. Chattanooga and Knoxville, both in the eastern part of the state near the Great Smoky Mountains, each has approximately one-third of the population of Memphis or Nashville. The city of Clarksville is a fifth significant population center, some 45 miles (72 km) northwest of Nashville. Murfreesboro is the sixth-largest city in Tennessee, consisting of some 108,755 residents."
+        },
+        {
+          "id": "cdd03b902bcd1566592d69e8",
+          "document_id": "52b5dd269f568156f9076e4e",
+          "source": "context.pdf",
+          "page": 14,
+          "start_char": 0,
+          "end_char": 679,
+          "text": "Tennessee\n\nMajor corporations with headquarters in Tennessee include FedEx, AutoZone and International Paper, all based in Memphis; Pilot Corporation and Regal Entertainment Group, based in Knoxville; Eastman Chemical Company, based in Kingsport; the North American headquarters of Nissan Motor Company, based in Franklin; Hospital Corporation of America and Caterpillar Financial, based in Nashville; and Unum, based in Chattanooga. Tennessee is also the location of the Volkswagen factory in Chattanooga, a $2 billion polysilicon production facility by Wacker Chemie in Bradley County, and a $1.2 billion polysilicon production facility by Hemlock Semiconductor in Clarksville."
+        }
+      ],
+      "audit_note": "Oracle receives complete annotated passages only; labels may be flawed. Not deployment input."
+    },
+    {
+      "case_id": "2hop__66167_90991-A-retrieved",
+      "pair_id": "2hop__66167_90991",
+      "hops": 2,
+      "question": "Who was picked over the player who has scored the most points in an NBA season in the draft?",
+      "reference_answerable": true,
+      "reference_answer": "Greg Oden",
+      "reference_aliases": [],
+      "condition": "replay_retrieved",
+      "evidence": [
+        {
+          "id": "ff7544e8ca86f7450212d1ef",
+          "document_id": "51621d34d1a2e1c98fb0a0a6",
+          "source": "context.pdf",
+          "page": 2,
+          "start_char": 0,
+          "end_char": 510,
+          "text": "List of National Basketball Association annual scoring leaders\n\nWilt Chamberlain holds the all - time records for total points scored (4,029) and points per game (50.4) in a season; both records were achieved in the 1961 -- 62 season. He also holds the rookie records for points per game when he averaged 37.6 points in the 1959 -- 60 season. Among active players, Kevin Durant has the highest point total (2,593) and the highest scoring average (32.0) in a season; both were achieved in the 2013 -- 14 season.",
+          "score": 1.053767,
+          "reasons": [
+            "Original query / clause relevance 0.855",
+            "MiniLM cosine 0.634",
+            "New clause coverage"
+          ]
+        },
+        {
+          "id": "52d503d5203aa83db7ba6bad",
+          "document_id": "51621d34d1a2e1c98fb0a0a6",
+          "source": "context.pdf",
+          "page": 18,
+          "start_char": 0,
+          "end_char": 848,
+          "text": "2007 NBA draft\n\nFreshman Greg Oden from Ohio State University was drafted first overall by the Portland Trail Blazers, who won the draft lottery. However, he missed the 2007 -- 08 season due to microfracture surgery on his right knee during the pre-season. Another freshman, Kevin Durant, was drafted second overall from the University of Texas by the Seattle SuperSonics, and went on to win the Rookie of the Year Award for the 2007 -- 08 season. Oden and Durant became the first freshmen to be selected with the top two picks in the draft. Al Horford, the son of former NBA player Tito Horford, was drafted third by the Atlanta Hawks. Of the three top picks, Durant and Horford were able to enjoy solid All - Star careers, while Oden was beset by numerous microfracture surgeries on both knees that limited him to only 82 games from 2008 to 2010.",
+          "score": 1.200506,
+          "reasons": [
+            "Original query / clause relevance 0.647",
+            "MiniLM cosine 0.648",
+            "Expanded frontier via kevin durant"
+          ]
+        },
+        {
+          "id": "e5c9d53b1c9703326d742db3",
+          "document_id": "51621d34d1a2e1c98fb0a0a6",
+          "source": "context.pdf",
+          "page": 3,
+          "start_char": 0,
+          "end_char": 988,
+          "text": "2008 NBA draft\n\nFor the first time in draft history the first three draft picks were all freshmen. The Chicago Bulls used the first overall pick to draft Chicago native Derrick Rose from the University of Memphis, who later went on to win the NBA Rookie of the Year Award, making him the first player to be drafted first overall and to win Rookie of the Year since LeBron James in 2003. The Miami Heat used the second pick to draft Michael Beasley from Kansas State University, and the Minnesota Timberwolves used the third pick to draft O. J. Mayo from University of Southern California. With five players taken in the draft, the University of Kansas tied University of Connecticut (2006) and University of Florida (2007) for the record with the most players selected in the first two rounds of an NBA draft. Another record was set when twelve freshmen were drafted, ten of whom were drafted in the first round. Of the players drafted, 29 are forwards, 19 are guards, and 12 are centers.",
+          "score": 1.252569,
+          "reasons": [
+            "Original query / clause relevance 0.701",
+            "MiniLM cosine 0.688",
+            "Expanded frontier via year award"
+          ]
+        },
+        {
+          "id": "1df6e422c74024b9c2c6812b",
+          "document_id": "51621d34d1a2e1c98fb0a0a6",
+          "source": "context.pdf",
+          "page": 15,
+          "start_char": 0,
+          "end_char": 1346,
+          "text": "1974 NBA draft\n\nThe 1974 NBA draft was the 28th annual draft of the National Basketball Association (NBA). The draft was held on May 28, 1974, before the 1974–75 season. In this draft, 18 NBA teams took turns selecting amateur U.S. college basketball players and other eligible players, including international players. The first two picks in the draft belonged to the teams that finished last in each conference, with the order determined by a coin flip. The Portland Trail Blazers won the coin flip and were awarded the first overall pick, while the Philadelphia 76ers were awarded the second pick. The remaining first-round picks and the subsequent rounds were assigned to teams in reverse order of their win–loss record in the previous season. Prior to the draft, the Capital Bullets were renamed the Washington Bullets. An expansion franchise, the New Orleans Jazz, took part in the NBA Draft for the first time and were assigned the tenth pick in each round. A player who had finished his four-year college eligibility was eligible for selection. If a player left college early, he would not be eligible for selection until his college class graduated. Before the draft, 20 college underclassmen were declared eligible for selection under the \"hardship\" rule. These players had applied and gave evidence of financial hardship to the league,",
+          "score": 1.222469,
+          "reasons": [
+            "Original query / clause relevance 0.659",
+            "MiniLM cosine 0.604",
+            "Expanded frontier via portland trail blazers"
+          ]
+        },
+        {
+          "id": "39a3fd4650de159d8c056abd",
+          "document_id": "51621d34d1a2e1c98fb0a0a6",
+          "source": "context.pdf",
+          "page": 10,
+          "start_char": 0,
+          "end_char": 516,
+          "text": "James Bailey (basketball)\n\nJames L. Bailey (born May 21, 1957) is a retired American professional basketball player. A 6'9\" (2.06 m) forward/center from Rutgers University, he was selected with the 6th pick of the 1979 NBA Draft by the Seattle SuperSonics. Nicknamed \"Jammin' James,\" he spent 9 seasons (1979–1988) in the National Basketball Association (NBA), playing for the Sonics as well as the New Jersey Nets, Houston Rockets, New York Knicks, and Phoenix Suns. He ended his NBA career with 5,246 total points.",
+          "score": 0.881931,
+          "reasons": [
+            "Original query / clause relevance 0.655",
+            "MiniLM cosine 0.627",
+            "Expanded frontier via james"
+          ]
+        }
+      ],
+      "audit_note": "Exact prior retrieved passages; no new ranking or planner."
+    },
+    {
+      "case_id": "2hop__66167_90991-A-oracle",
+      "pair_id": "2hop__66167_90991",
+      "hops": 2,
+      "question": "Who was picked over the player who has scored the most points in an NBA season in the draft?",
+      "reference_answerable": true,
+      "reference_answer": "Greg Oden",
+      "reference_aliases": [],
+      "condition": "annotated_gold_oracle",
+      "evidence": [
+        {
+          "id": "ff7544e8ca86f7450212d1ef",
+          "document_id": "51621d34d1a2e1c98fb0a0a6",
+          "source": "context.pdf",
+          "page": 2,
+          "start_char": 0,
+          "end_char": 510,
+          "text": "List of National Basketball Association annual scoring leaders\n\nWilt Chamberlain holds the all - time records for total points scored (4,029) and points per game (50.4) in a season; both records were achieved in the 1961 -- 62 season. He also holds the rookie records for points per game when he averaged 37.6 points in the 1959 -- 60 season. Among active players, Kevin Durant has the highest point total (2,593) and the highest scoring average (32.0) in a season; both were achieved in the 2013 -- 14 season."
+        },
+        {
+          "id": "52d503d5203aa83db7ba6bad",
+          "document_id": "51621d34d1a2e1c98fb0a0a6",
+          "source": "context.pdf",
+          "page": 18,
+          "start_char": 0,
+          "end_char": 848,
+          "text": "2007 NBA draft\n\nFreshman Greg Oden from Ohio State University was drafted first overall by the Portland Trail Blazers, who won the draft lottery. However, he missed the 2007 -- 08 season due to microfracture surgery on his right knee during the pre-season. Another freshman, Kevin Durant, was drafted second overall from the University of Texas by the Seattle SuperSonics, and went on to win the Rookie of the Year Award for the 2007 -- 08 season. Oden and Durant became the first freshmen to be selected with the top two picks in the draft. Al Horford, the son of former NBA player Tito Horford, was drafted third by the Atlanta Hawks. Of the three top picks, Durant and Horford were able to enjoy solid All - Star careers, while Oden was beset by numerous microfracture surgeries on both knees that limited him to only 82 games from 2008 to 2010."
+        }
+      ],
+      "audit_note": "Oracle receives complete annotated passages only; labels may be flawed. Not deployment input."
+    },
+    {
+      "case_id": "3hop1__848113_15840_36014-A-retrieved",
+      "pair_id": "3hop1__848113_15840_36014",
+      "hops": 3,
+      "question": "What was Nintendo's limit on games per developer per year on the abbreviation of the platform of Star Voyager?",
+      "reference_answerable": true,
+      "reference_answer": "five",
+      "reference_aliases": [],
+      "condition": "replay_retrieved",
+      "evidence": [
+        {
+          "id": "edfae9dfab45cd509aacf231",
+          "document_id": "568ce77c553992277995817c",
+          "source": "context.pdf",
+          "page": 13,
+          "start_char": 0,
+          "end_char": 279,
+          "text": "Star Voyager\n\nStar Voyager is an outer space shooter for the Nintendo Entertainment System. The gameplay is a first-person shooter from inside the cockpit of a spaceship. The player navigates \"sub spaces\" of a larger \"world map.\" Gameplay takes place between different subspaces.",
+          "score": 1.233677,
+          "reasons": [
+            "Original query / clause relevance 1.040",
+            "MiniLM cosine 0.433",
+            "New clause coverage"
+          ]
+        },
+        {
+          "id": "073cbc31dba5213e793a69b1",
+          "document_id": "568ce77c553992277995817c",
+          "source": "context.pdf",
+          "page": 18,
+          "start_char": 0,
+          "end_char": 590,
+          "text": "Nintendo Entertainment System\n\nNintendo's near monopoly on the home video game market left it with a degree of influence over the industry. Unlike Atari, which never actively courted third-party developers (and even went to court in an attempt to force Activision to cease production of Atari 2600 games), Nintendo had anticipated and encouraged the involvement of third-party software developers; strictly, however, on Nintendo's terms. Some of the Nintendo platform-control measures were adopted by later console manufacturers such as Sega, Sony, and Microsoft, although not as stringent.",
+          "score": 1.439037,
+          "reasons": [
+            "Original query / clause relevance 0.539",
+            "MiniLM cosine 0.447",
+            "New clause coverage",
+            "Expanded frontier via nintendo entertainment system"
+          ]
+        },
+        {
+          "id": "7fb0b45893c9172c45634364",
+          "document_id": "568ce77c553992277995817c",
+          "source": "context.pdf",
+          "page": 5,
+          "start_char": 0,
+          "end_char": 835,
+          "text": "Super Nintendo Entertainment System\n\nDuring the NES era, Nintendo maintained exclusive control over titles released for the system—the company had to approve every game, each third-party developer could only release up to five games per year (but some third parties got around this by using different names, for example Konami's \"Ultra Games\" brand), those games could not be released on another console within two years, and Nintendo was the exclusive manufacturer and supplier of NES cartridges. However, competition from Sega's console brought an end to this practice; in 1991, Acclaim began releasing games for both platforms, with most of Nintendo's other licensees following suit over the next several years; Capcom (which licensed some games to Sega instead of producing them directly) and Square were the most notable holdouts.",
+          "score": 1.722166,
+          "reasons": [
+            "Original query / clause relevance 0.822",
+            "MiniLM cosine 0.561",
+            "New clause coverage",
+            "Expanded frontier via nintendo entertainment system"
+          ]
+        },
+        {
+          "id": "dd13b3a5e6d5cf82ebc9bc74",
+          "document_id": "568ce77c553992277995817c",
+          "source": "context.pdf",
+          "page": 8,
+          "start_char": 0,
+          "end_char": 319,
+          "text": "Super Mario Bros. 2\n\nSuper Mario Bros. 2 is a platform game developed and published by Nintendo for the Nintendo Entertainment System. The game was first released in North America in October 1988, and in PAL regions the following year. Super Mario Bros. 2 has been remade or re-released for several video game consoles.",
+          "score": 1.231937,
+          "reasons": [
+            "Original query / clause relevance 0.479",
+            "MiniLM cosine 0.398",
+            "Expanded frontier via nintendo entertainment system"
+          ]
+        },
+        {
+          "id": "17bb5bed4b8d4df0d501fcc5",
+          "document_id": "568ce77c553992277995817c",
+          "source": "context.pdf",
+          "page": 12,
+          "start_char": 0,
+          "end_char": 566,
+          "text": "Super Mario Bros. 3\n\nSuper Mario Bros. 3 is a platform video game developed and published by Nintendo for the Nintendo Entertainment System (NES). It was first released in Japan on October 23, 1988, and later in North America on February 12, 1990. The game was developed by Nintendo Entertainment Analysis and Development, led by Shigeru Miyamoto and Takashi Tezuka. Enhanced remakes were later released on the Super NES in 1993 and the Game Boy Advance in 2003. The game has been re-released as a Virtual Console title for the Wii, Nintendo 3DS, and Wii U consoles.",
+          "score": 1.063616,
+          "reasons": [
+            "Original query / clause relevance 0.411",
+            "MiniLM cosine 0.397",
+            "Expanded frontier via nintendo entertainment system"
+          ]
+        }
+      ],
+      "audit_note": "Exact prior retrieved passages; no new ranking or planner."
+    },
+    {
+      "case_id": "3hop1__848113_15840_36014-A-oracle",
+      "pair_id": "3hop1__848113_15840_36014",
+      "hops": 3,
+      "question": "What was Nintendo's limit on games per developer per year on the abbreviation of the platform of Star Voyager?",
+      "reference_answerable": true,
+      "reference_answer": "five",
+      "reference_aliases": [],
+      "condition": "annotated_gold_oracle",
+      "evidence": [
+        {
+          "id": "7fb0b45893c9172c45634364",
+          "document_id": "568ce77c553992277995817c",
+          "source": "context.pdf",
+          "page": 5,
+          "start_char": 0,
+          "end_char": 835,
+          "text": "Super Nintendo Entertainment System\n\nDuring the NES era, Nintendo maintained exclusive control over titles released for the system—the company had to approve every game, each third-party developer could only release up to five games per year (but some third parties got around this by using different names, for example Konami's \"Ultra Games\" brand), those games could not be released on another console within two years, and Nintendo was the exclusive manufacturer and supplier of NES cartridges. However, competition from Sega's console brought an end to this practice; in 1991, Acclaim began releasing games for both platforms, with most of Nintendo's other licensees following suit over the next several years; Capcom (which licensed some games to Sega instead of producing them directly) and Square were the most notable holdouts."
+        },
+        {
+          "id": "edfae9dfab45cd509aacf231",
+          "document_id": "568ce77c553992277995817c",
+          "source": "context.pdf",
+          "page": 13,
+          "start_char": 0,
+          "end_char": 279,
+          "text": "Star Voyager\n\nStar Voyager is an outer space shooter for the Nintendo Entertainment System. The gameplay is a first-person shooter from inside the cockpit of a spaceship. The player navigates \"sub spaces\" of a larger \"world map.\" Gameplay takes place between different subspaces."
+        },
+        {
+          "id": "13ae655ad25a7796b7fb4ece",
+          "document_id": "568ce77c553992277995817c",
+          "source": "context.pdf",
+          "page": 14,
+          "start_char": 0,
+          "end_char": 709,
+          "text": "Nintendo Entertainment System\n\nThe Nintendo Entertainment System (also abbreviated as NES) is an 8-bit home video game console that was developed and manufactured by Nintendo. It was initially released in Japan as the Family Computer (Japanese: ファミリーコンピュータ, Hepburn: Famirī Konpyūta?) (also known by the portmanteau abbreviation Famicom (ファミコン, Famikon?) and abbreviated as FC) on July 15, 1983, and was later released in North America during 1985, in Europe during 1986, and Australia in 1987. In South Korea, it was known as the Hyundai Comboy (현대 컴보이 Hyeondae Keomboi) and was distributed by SK Hynix which then was known as Hyundai Electronics. It was succeeded by the Super Nintendo Entertainment System."
+        }
+      ],
+      "audit_note": "Oracle receives complete annotated passages only; labels may be flawed. Not deployment input."
+    },
+    {
+      "case_id": "3hop1__146155_131905_41948-A-retrieved",
+      "pair_id": "3hop1__146155_131905_41948",
+      "hops": 3,
+      "question": "Besides the body of water by the city where Nicolaus Schuback died and the Irish Channel, what else was lowered in the last cold phase?",
+      "reference_answerable": true,
+      "reference_answer": "English Channel",
+      "reference_aliases": [
+        "The Channel"
+      ],
+      "condition": "replay_retrieved",
+      "evidence": [
+        {
+          "id": "02823717ed9516c647a60d9c",
+          "document_id": "546d2dd343c14d0c824fdf31",
+          "source": "context.pdf",
+          "page": 3,
+          "start_char": 0,
+          "end_char": 298,
+          "text": "Nicolaus Schuback\n\nNicolaus Schuback (February 18, 1700, Jork – July 28, 1783, Hamburg) was a lawyer from Germany. In the time from October 29, 1754 till August 28, 1782 he was mayor of Hamburg. Upon his death his family minted a special coin which was given to the people who attended the funeral.",
+          "score": 1.211344,
+          "reasons": [
+            "Original query / clause relevance 1.013",
+            "MiniLM cosine 0.302",
+            "New clause coverage"
+          ]
+        },
+        {
+          "id": "ae1325350de80c252ef2fc51",
+          "document_id": "546d2dd343c14d0c824fdf31",
+          "source": "context.pdf",
+          "page": 17,
+          "start_char": 0,
+          "end_char": 632,
+          "text": "Rhine\n\nThe last glacial ran from ~74,000 (BP = Before Present), until the end of the Pleistocene (~11,600 BP). In northwest Europe, it saw two very cold phases, peaking around 70,000 BP and around 29,000–24,000 BP. The last phase slightly predates the global last ice age maximum (Last Glacial Maximum). During this time, the lower Rhine flowed roughly west through the Netherlands and extended to the southwest, through the English Channel and finally, to the Atlantic Ocean. The English Channel, the Irish Channel and most of the North Sea were dry land, mainly because sea level was approximately 120 m (390 ft) lower than today.",
+          "score": 1.047267,
+          "reasons": [
+            "Original query / clause relevance 0.847",
+            "MiniLM cosine 0.464",
+            "New clause coverage"
+          ]
+        },
+        {
+          "id": "d40d0a48c01fadcfe28ea127",
+          "document_id": "546d2dd343c14d0c824fdf31",
+          "source": "context.pdf",
+          "page": 9,
+          "start_char": 0,
+          "end_char": 418,
+          "text": "English Channel\n\nThe English Channel (French: la Manche, ``The Sleeve ''; German: Ärmelkanal,`` Sleeve Channel''; Breton: Mor Breizh, ``Sea of Brittany ''; Cornish: Mor Bretannek,`` British Sea''), also called simply the Channel, is the body of water that separates southern England from northern France, and links the southern part of the North Sea to the Atlantic Ocean. It is the busiest shipping area in the world.",
+          "score": 1.291164,
+          "reasons": [
+            "Original query / clause relevance 0.519",
+            "MiniLM cosine 0.281",
+            "Expanded frontier via english channel"
+          ]
+        },
+        {
+          "id": "b915b6ab5669c45987446111",
+          "document_id": "546d2dd343c14d0c824fdf31",
+          "source": "context.pdf",
+          "page": 2,
+          "start_char": 0,
+          "end_char": 595,
+          "text": "Hamburg\n\nHamburg is at a sheltered natural harbour on the southern fanning-out of the Jutland Peninsula, between Continental Europe to the south and Scandinavia to the north, with the North Sea to the west and the Baltic Sea to the northeast. It is on the River Elbe at its confluence with the Alster and Bille. The city centre is around the Binnenalster (\"Inner Alster\") and Außenalster (\"Outer Alster\"), both formed by damming the River Alster to create lakes. The islands of Neuwerk, Scharhörn, and Nigehörn, away in the Hamburg Wadden Sea National Park, are also part of the city of Hamburg.",
+          "score": 0.948298,
+          "reasons": [
+            "Original query / clause relevance 0.316",
+            "MiniLM cosine 0.184",
+            "Expanded frontier via hamburg"
+          ]
+        },
+        {
+          "id": "c79fc8280ef6aaad05fdc748",
+          "document_id": "546d2dd343c14d0c824fdf31",
+          "source": "context.pdf",
+          "page": 1,
+          "start_char": 0,
+          "end_char": 422,
+          "text": "English Channel\n\nThe English Channel (French: la Manche, ``The Sleeve ''; German: Ärmelkanal,`` Sleeve Channel''; Breton: Mor Breizh, ``Sea of Brittany ''; Cornish: Mor Bretannek,`` Sea of Brittany''), also called simply the Channel, is the body of water that separates southern England from northern France, and links the southern part of the North Sea to the Atlantic Ocean. It is the busiest shipping area in the world.",
+          "score": 0.935605,
+          "reasons": [
+            "Original query / clause relevance 0.516",
+            "MiniLM cosine 0.278",
+            "Expanded frontier via english channel"
+          ]
+        }
+      ],
+      "audit_note": "Exact prior retrieved passages; no new ranking or planner."
+    },
+    {
+      "case_id": "3hop1__146155_131905_41948-A-oracle",
+      "pair_id": "3hop1__146155_131905_41948",
+      "hops": 3,
+      "question": "Besides the body of water by the city where Nicolaus Schuback died and the Irish Channel, what else was lowered in the last cold phase?",
+      "reference_answerable": true,
+      "reference_answer": "English Channel",
+      "reference_aliases": [
+        "The Channel"
+      ],
+      "condition": "annotated_gold_oracle",
+      "evidence": [
+        {
+          "id": "b915b6ab5669c45987446111",
+          "document_id": "546d2dd343c14d0c824fdf31",
+          "source": "context.pdf",
+          "page": 2,
+          "start_char": 0,
+          "end_char": 595,
+          "text": "Hamburg\n\nHamburg is at a sheltered natural harbour on the southern fanning-out of the Jutland Peninsula, between Continental Europe to the south and Scandinavia to the north, with the North Sea to the west and the Baltic Sea to the northeast. It is on the River Elbe at its confluence with the Alster and Bille. The city centre is around the Binnenalster (\"Inner Alster\") and Außenalster (\"Outer Alster\"), both formed by damming the River Alster to create lakes. The islands of Neuwerk, Scharhörn, and Nigehörn, away in the Hamburg Wadden Sea National Park, are also part of the city of Hamburg."
+        },
+        {
+          "id": "02823717ed9516c647a60d9c",
+          "document_id": "546d2dd343c14d0c824fdf31",
+          "source": "context.pdf",
+          "page": 3,
+          "start_char": 0,
+          "end_char": 298,
+          "text": "Nicolaus Schuback\n\nNicolaus Schuback (February 18, 1700, Jork – July 28, 1783, Hamburg) was a lawyer from Germany. In the time from October 29, 1754 till August 28, 1782 he was mayor of Hamburg. Upon his death his family minted a special coin which was given to the people who attended the funeral."
+        },
+        {
+          "id": "ae1325350de80c252ef2fc51",
+          "document_id": "546d2dd343c14d0c824fdf31",
+          "source": "context.pdf",
+          "page": 17,
+          "start_char": 0,
+          "end_char": 632,
+          "text": "Rhine\n\nThe last glacial ran from ~74,000 (BP = Before Present), until the end of the Pleistocene (~11,600 BP). In northwest Europe, it saw two very cold phases, peaking around 70,000 BP and around 29,000–24,000 BP. The last phase slightly predates the global last ice age maximum (Last Glacial Maximum). During this time, the lower Rhine flowed roughly west through the Netherlands and extended to the southwest, through the English Channel and finally, to the Atlantic Ocean. The English Channel, the Irish Channel and most of the North Sea were dry land, mainly because sea level was approximately 120 m (390 ft) lower than today."
+        }
+      ],
+      "audit_note": "Oracle receives complete annotated passages only; labels may be flawed. Not deployment input."
+    },
+    {
+      "case_id": "4hop2__567956_14670_8987_8529-A-retrieved",
+      "pair_id": "4hop2__567956_14670_8987_8529",
+      "hops": 4,
+      "question": "Normalization occurred in Country A that invaded Country B because the military branch that Air Defense Artillery is part of was unprepared. when was the word \"Slavs\" used in the national anthem of Country B?",
+      "reference_answerable": true,
+      "reference_answer": "1943–1992",
+      "reference_aliases": [],
+      "condition": "replay_retrieved",
+      "evidence": [
+        {
+          "id": "3b4e5f66dc40cd637f967ac9",
+          "document_id": "8bf6c8c2a6bb426dc8263190",
+          "source": "context.pdf",
+          "page": 9,
+          "start_char": 0,
+          "end_char": 207,
+          "text": "Slavs\n\nThe word \"Slavs\" was used in the national anthem of the Slovak Republic (1939–1945), Yugoslavia (1943–1992) and the Federal Republic of Yugoslavia (1992–2003), later Serbia and Montenegro (2003–2006).",
+          "score": 1.37,
+          "reasons": [
+            "Original query / clause relevance 1.200",
+            "MiniLM cosine 0.704",
+            "New clause coverage"
+          ]
+        },
+        {
+          "id": "3deb76e63c3dcf529eb0fd9d",
+          "document_id": "8bf6c8c2a6bb426dc8263190",
+          "source": "context.pdf",
+          "page": 13,
+          "start_char": 0,
+          "end_char": 377,
+          "text": "Josip Broz Tito\n\nIn 1968, Tito offered Czechoslovak leader Alexander Dubček to fly to Prague on three hours notice if Dubček needed help in facing down the Soviets. In April 1969, Tito removed generals Ivan Gošnjak and Rade Hamović in the aftermath of the invasion of Czechoslovakia due to the unpreparedness of the Yugoslav army to respond to a similar invasion of Yugoslavia.",
+          "score": 0.907548,
+          "reasons": [
+            "Original query / clause relevance 0.467",
+            "MiniLM cosine 0.379",
+            "New clause coverage",
+            "Expanded frontier via yugoslavia"
+          ]
+        },
+        {
+          "id": "14d30aa2dc33cc63a0e6d4b1",
+          "document_id": "8bf6c8c2a6bb426dc8263190",
+          "source": "context.pdf",
+          "page": 6,
+          "start_char": 0,
+          "end_char": 1054,
+          "text": "United States Department of the Navy\n\nThe United States Department of the Navy (DoN) was established by an Act of Congress on April 30, 1798 (initiated by the recommendation of James McHenry), to provide a government organizational structure to the United States Navy, the United States Marine Corps (from 1834 onward) and, when directed by the President (or Congress during time of war), the United States Coast Guard, as a service within the Navy, though each remain independent service branches. The Department of the Navy was an Executive Department and the Secretary of the Navy was a member of the President's cabinet until 1949, when amendments to the National Security Act of 1947 changed the name of the National Military Establishment to the Department of Defense and made it an Executive Department. The Department of the Navy then became, along with the Department of the Army and Department of the Air Force, a Military Department within the Department of Defense: subject to the authority, direction and control of the Secretary of Defense.",
+          "score": 0.70447,
+          "reasons": [
+            "Original query / clause relevance 0.285",
+            "MiniLM cosine 0.170",
+            "New clause coverage",
+            "Expanded frontier via april"
+          ]
+        },
+        {
+          "id": "bb8587481d1c8f0a0a492a9d",
+          "document_id": "8bf6c8c2a6bb426dc8263190",
+          "source": "context.pdf",
+          "page": 17,
+          "start_char": 0,
+          "end_char": 893,
+          "text": "History of the United States Air Force\n\nThe United States Air Force became a separate military service on 18 September 1947 with the implementation of the National Security Act of 1947. The Act created the National Military Establishment, later renamed the United States Department of Defense, which was composed of four of the five branches, the Army, Marine Corps, Navy, and a newly created Air Force. Prior to 1947, the responsibility for military aviation was divided between the Army for land - based operations and the Navy and Marine Corps for sea - based operations from aircraft carrier and amphibious aircraft. The Army created the first antecedent of the Air Force on 1 August 1907, which through a succession of changes of organization, titles, and missions advanced toward eventual separation 40 years later. The predecessor organizations leading up to today's U.S. Air Force are:",
+          "score": 0.98454,
+          "reasons": [
+            "Original query / clause relevance 0.351",
+            "MiniLM cosine 0.227",
+            "New clause coverage",
+            "Expanded frontier via national military establishment"
+          ]
+        },
+        {
+          "id": "cf53bd8b943707673b512d34",
+          "document_id": "8bf6c8c2a6bb426dc8263190",
+          "source": "context.pdf",
+          "page": 15,
+          "start_char": 0,
+          "end_char": 645,
+          "text": "United States Army\n\nCurrently, the army is divided into the Regular Army, the Army Reserve, and the Army National Guard. The army is also divided into major branches such as Air Defense Artillery, Infantry, Aviation, Signal Corps, Corps of Engineers, and Armor. Before 1903 members of the National Guard were considered state soldiers unless federalized (i.e., activated) by the President. Since the Militia Act of 1903 all National Guard soldiers have held dual status: as National Guardsmen under the authority of the governor of their state or territory and, when activated, as a reserve of the U.S. Army under the authority of the President.",
+          "score": 0.770005,
+          "reasons": [
+            "Original query / clause relevance 0.414",
+            "MiniLM cosine 0.204",
+            "New clause coverage",
+            "Expanded frontier via president"
+          ]
+        }
+      ],
+      "audit_note": "Exact prior retrieved passages; no new ranking or planner."
+    },
+    {
+      "case_id": "4hop2__567956_14670_8987_8529-A-oracle",
+      "pair_id": "4hop2__567956_14670_8987_8529",
+      "hops": 4,
+      "question": "Normalization occurred in Country A that invaded Country B because the military branch that Air Defense Artillery is part of was unprepared. when was the word \"Slavs\" used in the national anthem of Country B?",
+      "reference_answerable": true,
+      "reference_answer": "1943–1992",
+      "reference_aliases": [],
+      "condition": "annotated_gold_oracle",
+      "evidence": [
+        {
+          "id": "3b4e5f66dc40cd637f967ac9",
+          "document_id": "8bf6c8c2a6bb426dc8263190",
+          "source": "context.pdf",
+          "page": 9,
+          "start_char": 0,
+          "end_char": 207,
+          "text": "Slavs\n\nThe word \"Slavs\" was used in the national anthem of the Slovak Republic (1939–1945), Yugoslavia (1943–1992) and the Federal Republic of Yugoslavia (1992–2003), later Serbia and Montenegro (2003–2006)."
+        },
+        {
+          "id": "3deb76e63c3dcf529eb0fd9d",
+          "document_id": "8bf6c8c2a6bb426dc8263190",
+          "source": "context.pdf",
+          "page": 13,
+          "start_char": 0,
+          "end_char": 377,
+          "text": "Josip Broz Tito\n\nIn 1968, Tito offered Czechoslovak leader Alexander Dubček to fly to Prague on three hours notice if Dubček needed help in facing down the Soviets. In April 1969, Tito removed generals Ivan Gošnjak and Rade Hamović in the aftermath of the invasion of Czechoslovakia due to the unpreparedness of the Yugoslav army to respond to a similar invasion of Yugoslavia."
+        },
+        {
+          "id": "330cfc3160385549977a3740",
+          "document_id": "8bf6c8c2a6bb426dc8263190",
+          "source": "context.pdf",
+          "page": 14,
+          "start_char": 0,
+          "end_char": 395,
+          "text": "Prague underground (culture)\n\nPrague underground was an underground culture developed in Prague, Czechoslovakia in the late 1960s and 1970s during the Normalization period. The movement was characterized by resistance against conformity, conventions, and consumerism. Because of its non-conformity, it had serious problems with the communist regime which considered it as a political opposition."
+        },
+        {
+          "id": "cf53bd8b943707673b512d34",
+          "document_id": "8bf6c8c2a6bb426dc8263190",
+          "source": "context.pdf",
+          "page": 15,
+          "start_char": 0,
+          "end_char": 645,
+          "text": "United States Army\n\nCurrently, the army is divided into the Regular Army, the Army Reserve, and the Army National Guard. The army is also divided into major branches such as Air Defense Artillery, Infantry, Aviation, Signal Corps, Corps of Engineers, and Armor. Before 1903 members of the National Guard were considered state soldiers unless federalized (i.e., activated) by the President. Since the Militia Act of 1903 all National Guard soldiers have held dual status: as National Guardsmen under the authority of the governor of their state or territory and, when activated, as a reserve of the U.S. Army under the authority of the President."
+        }
+      ],
+      "audit_note": "Oracle receives complete annotated passages only; labels may be flawed. Not deployment input."
+    },
+    {
+      "case_id": "4hop1__324759_378185_282674_759393-A-retrieved",
+      "pair_id": "4hop1__324759_378185_282674_759393",
+      "hops": 4,
+      "question": "What is the capital of the county that shares a border with the county where Pierce Manufacturing's headquarters are located?",
+      "reference_answerable": true,
+      "reference_answer": "Green Bay",
+      "reference_aliases": [],
+      "condition": "replay_retrieved",
+      "evidence": [
+        {
+          "id": "0a0e59cccaece741dc659ac5",
+          "document_id": "298190eb83828eea5520433f",
+          "source": "context.pdf",
+          "page": 10,
+          "start_char": 0,
+          "end_char": 778,
+          "text": "Pierce Manufacturing\n\nPierce Manufacturing is an American, Appleton, Wisconsin-based manufacturer of custom fire and rescue apparatus and a wholly owned subsidiary of Oshkosh Corporation. Pierce was acquired by Oshkosh in 1996 and is currently the largest fire apparatus company in the world. The company was founded in 1913 by Humphrey Pierce and his son Dudley as the Pierce Auto Body Works Inc., and concentrated on building custom truck bodies for the Ford Model T. The first production facility was designed in 1917 and enlarged in 1918 by architect Wallace W. DeLong. From the 1960s to the early 1980s, Pierce was primarily known for building custom bodies on commercial and other manufacturer's custom chassis, and was considered an original equipment manufacturer (OEM).",
+          "score": 1.37,
+          "reasons": [
+            "Original query / clause relevance 1.200",
+            "MiniLM cosine 0.492",
+            "New clause coverage"
+          ]
+        },
+        {
+          "id": "759080479fc591fc19f95401",
+          "document_id": "298190eb83828eea5520433f",
+          "source": "context.pdf",
+          "page": 2,
+          "start_char": 0,
+          "end_char": 351,
+          "text": "John C. Petersen\n\nJohn C. Petersen (November 2, 1842 – July 10, 1887) was an American butcher and farmer from Appleton, Wisconsin who served as a member of the Wisconsin State Assembly from Outagamie County. He was elected in 1878 as a Greenbacker, and was re-elected the next year as a \"Greenback Democrat\" (even though he was opposed by a Democrat).",
+          "score": 1.086294,
+          "reasons": [
+            "Original query / clause relevance 0.493",
+            "MiniLM cosine 0.292",
+            "New clause coverage",
+            "Expanded frontier via appleton"
+          ]
+        },
+        {
+          "id": "00afe97596e115ea603d7528",
+          "document_id": "298190eb83828eea5520433f",
+          "source": "context.pdf",
+          "page": 20,
+          "start_char": 0,
+          "end_char": 263,
+          "text": "Jerome Quinn\n\nBorn in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay Common Council, the Brown County, Wisconsin Board of Supervisors, the local Board of Education, and the Wisconsin State Assembly from 1955 until 1973. He was a Republican.",
+          "score": 0.8713,
+          "reasons": [
+            "Original query / clause relevance 0.245",
+            "MiniLM cosine 0.182",
+            "Expanded frontier via wisconsin state assembly"
+          ]
+        },
+        {
+          "id": "c104a3250e820e4c33a14476",
+          "document_id": "298190eb83828eea5520433f",
+          "source": "context.pdf",
+          "page": 13,
+          "start_char": 0,
+          "end_char": 268,
+          "text": "Pulaski High School\n\nPulaski High School is a public high school in Pulaski, Wisconsin, in Brown County, Wisconsin (school district also serves parts of Shawano, Outagamie and Oconto counties), that serves students in grades 9 through 12. Its mascot is the Red Raider.",
+          "score": 0.783953,
+          "reasons": [
+            "Original query / clause relevance 0.168",
+            "MiniLM cosine 0.114",
+            "Expanded frontier via brown county"
+          ]
+        },
+        {
+          "id": "bbec9a3233da14d9547c4644",
+          "document_id": "298190eb83828eea5520433f",
+          "source": "context.pdf",
+          "page": 3,
+          "start_char": 0,
+          "end_char": 179,
+          "text": "Braddon, Australian Capital Territory\n\nBraddon (postcode: 2612) is an inner north suburb of Canberra, Australian Capital Territory, Australia located adjacent to the Canberra CBD.",
+          "score": 0.500482,
+          "reasons": [
+            "Original query / clause relevance 0.568",
+            "MiniLM cosine 0.329",
+            "New clause coverage"
+          ]
+        }
+      ],
+      "audit_note": "Exact prior retrieved passages; no new ranking or planner."
+    },
+    {
+      "case_id": "4hop1__324759_378185_282674_759393-A-oracle",
+      "pair_id": "4hop1__324759_378185_282674_759393",
+      "hops": 4,
+      "question": "What is the capital of the county that shares a border with the county where Pierce Manufacturing's headquarters are located?",
+      "reference_answerable": true,
+      "reference_answer": "Green Bay",
+      "reference_aliases": [],
+      "condition": "annotated_gold_oracle",
+      "evidence": [
+        {
+          "id": "759080479fc591fc19f95401",
+          "document_id": "298190eb83828eea5520433f",
+          "source": "context.pdf",
+          "page": 2,
+          "start_char": 0,
+          "end_char": 351,
+          "text": "John C. Petersen\n\nJohn C. Petersen (November 2, 1842 – July 10, 1887) was an American butcher and farmer from Appleton, Wisconsin who served as a member of the Wisconsin State Assembly from Outagamie County. He was elected in 1878 as a Greenbacker, and was re-elected the next year as a \"Greenback Democrat\" (even though he was opposed by a Democrat)."
+        },
+        {
+          "id": "0a0e59cccaece741dc659ac5",
+          "document_id": "298190eb83828eea5520433f",
+          "source": "context.pdf",
+          "page": 10,
+          "start_char": 0,
+          "end_char": 778,
+          "text": "Pierce Manufacturing\n\nPierce Manufacturing is an American, Appleton, Wisconsin-based manufacturer of custom fire and rescue apparatus and a wholly owned subsidiary of Oshkosh Corporation. Pierce was acquired by Oshkosh in 1996 and is currently the largest fire apparatus company in the world. The company was founded in 1913 by Humphrey Pierce and his son Dudley as the Pierce Auto Body Works Inc., and concentrated on building custom truck bodies for the Ford Model T. The first production facility was designed in 1917 and enlarged in 1918 by architect Wallace W. DeLong. From the 1960s to the early 1980s, Pierce was primarily known for building custom bodies on commercial and other manufacturer's custom chassis, and was considered an original equipment manufacturer (OEM)."
+        },
+        {
+          "id": "c104a3250e820e4c33a14476",
+          "document_id": "298190eb83828eea5520433f",
+          "source": "context.pdf",
+          "page": 13,
+          "start_char": 0,
+          "end_char": 268,
+          "text": "Pulaski High School\n\nPulaski High School is a public high school in Pulaski, Wisconsin, in Brown County, Wisconsin (school district also serves parts of Shawano, Outagamie and Oconto counties), that serves students in grades 9 through 12. Its mascot is the Red Raider."
+        },
+        {
+          "id": "00afe97596e115ea603d7528",
+          "document_id": "298190eb83828eea5520433f",
+          "source": "context.pdf",
+          "page": 20,
+          "start_char": 0,
+          "end_char": 263,
+          "text": "Jerome Quinn\n\nBorn in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay Common Council, the Brown County, Wisconsin Board of Supervisors, the local Board of Education, and the Wisconsin State Assembly from 1955 until 1973. He was a Republican."
+        }
+      ],
+      "audit_note": "Oracle receives complete annotated passages only; labels may be flawed. Not deployment input."
+    }
+  ],
+  "paired": [
+    {
+      "case_id": "2hop__29893_29898-clean-A",
+      "pair_id": "2hop__29893_29898",
+      "hops": 2,
+      "question": "According to the passages, which affiliate left the network whose owned-and-operated stations follow the CB call-letter naming convention, because of an agreement with CHBC?",
+      "reference_answerable": true,
+      "reference_answer": "CFJC-TV in Kamloops",
+      "reference_aliases": [],
+      "condition": "curated_source_context",
+      "evidence": [
+        {
+          "id": "54e4e4f8c689dc46d4e0e8af",
+          "document_id": "df438e52810df5ff7d557851",
+          "source": "context.pdf",
+          "page": 5,
+          "start_char": 0,
+          "end_char": 1165,
+          "text": "CBC Television\n\nPrivate CBC affiliates are not as common as they were in the past, as many such stations have been purchased either by the CBC itself or by Canwest Global or CHUM Limited, respectively becoming E! or A-Channel (later A, now CTV Two) stations. One private CBC affiliate, CHBC-TV in Kelowna, joined E! (then known as CH) on February 27, 2006. When a private CBC affiliate reaffiliates with another network, the CBC has normally added a retransmitter of its nearest O&O station to ensure that CBC service is continued. However, due to an agreement between CHBC and CFJC-TV in Kamloops, CFJC also disaffiliated from the CBC on February 27, 2006, but no retransmitters were installed in the licence area. Former private CBC affiliates CKPG-TV Prince George and CHAT-TV Medicine Hat disaffiliated on August 31, 2008 and joined E!, but the CBC announced it will not add new retransmitters to these areas. Incidentally, CFJC, CKPG and CHAT are all owned by an independent media company, Jim Pattison Group. With the closure of E! and other changes in the media landscape, several former CBC affiliates have since joined City or Global, or closed altogether."
+        },
+        {
+          "id": "2aaf65c132fd7a7ab236682b",
+          "document_id": "df438e52810df5ff7d557851",
+          "source": "context.pdf",
+          "page": 4,
+          "start_char": 0,
+          "end_char": 543,
+          "text": "KVTI\n\nKVTI (90.9 FM) is a National Public Radio affiliate station operated by Northwest Public Radio, licensed to Tacoma, Washington, and operates at 90.9 MHz with an ERP of 51 kW. As an \"NPR & Classical Music\" station, it broadcasts NPR news, local and syndicated classical music shows (switching to jazz music on weekends), and other public radio programming. The station is owned by Clover Park Technical College in Lakewood, but since 2010, has been operated by the Edward R. Murrow College of Communication at Washington State University."
+        },
+        {
+          "id": "69f9f37417c3e5741ed91b21",
+          "document_id": "df438e52810df5ff7d557851",
+          "source": "context.pdf",
+          "page": 6,
+          "start_char": 0,
+          "end_char": 429,
+          "text": "WRBJ-FM\n\nWRBJ-FM (97.7 FM) is an urban contemporary radio station in Jackson, Mississippi, but licensed to Brandon, Mississippi. The station is owned and operated by Roberts Broadcasting, former owners of The CW television affiliate WRBJ. Its studios are located at The Roberts Building along State Street in Jackson, just two blocks north of the Mississippi State Capitol building, and the transmitter tower is south of Brandon."
+        },
+        {
+          "id": "569b5510fce98fad7899a48b",
+          "document_id": "df438e52810df5ff7d557851",
+          "source": "context.pdf",
+          "page": 1,
+          "start_char": 0,
+          "end_char": 465,
+          "text": "WCCO-TV\n\nWCCO-TV, virtual channel 4 (UHF digital channel 32), is a CBS owned-and-operated television station, licensed to Minneapolis, Minnesota, United States and serving the Twin Cities television market. The station is owned by the CBS Television Stations subsidiary of CBS Corporation. WCCO-TV's studios are located on South 11th Street along Nicollet Mall in downtown Minneapolis, and its transmitter is located at the Telefarm complex in Shoreview, Minnesota."
+        },
+        {
+          "id": "f2025956bc09d1c667d889ea",
+          "document_id": "df438e52810df5ff7d557851",
+          "source": "context.pdf",
+          "page": 7,
+          "start_char": 0,
+          "end_char": 1181,
+          "text": "CBC Television\n\nMost CBC television stations, including those in the major cities, are owned and operated by the CBC itself. CBC O&O stations operate as a mostly seamless national service with few deviations from the main network schedule, although there are some regional differences from time to time. For on-air identification, most CBC stations use the CBC brand rather than their call letters, not identifying themselves specifically until sign-on or sign-off (though some, like Toronto's CBLT, do not ID themselves at all except through PSIP). All CBC O&O stations have a standard call letter naming convention, in that the first two letters are \"CB\" (an ITU prefix allocated not to Canada, but to Chile) and the last letter is \"T\". Only the third letter varies from market to market; however, that letter is typically the same as the third letter of the CBC Radio One and CBC Radio 2 stations in the same market. An exception to this rule are the CBC North stations in Yellowknife, Whitehorse and Iqaluit, whose call signs begin with \"CF\" due to their historic association with the CBC's Frontier Coverage Package prior to the advent of microwave and satellite broadcasting."
+        }
+      ],
+      "audit_note": "CBC call-letter convention identifies the network; agreement identifies CFJC. Missing agreement passage removes answer.",
+      "removed_page": null,
+      "origin": "MuSiQue passage-derived custom question"
+    },
+    {
+      "case_id": "2hop__29893_29898-clean-U",
+      "pair_id": "2hop__29893_29898",
+      "hops": 2,
+      "question": "According to the passages, which affiliate left the network whose owned-and-operated stations follow the CB call-letter naming convention, because of an agreement with CHBC?",
+      "reference_answerable": false,
+      "reference_answer": null,
+      "reference_aliases": [],
+      "condition": "curated_source_context",
+      "evidence": [
+        {
+          "id": "7b24ce2a7f38da3229c658de",
+          "document_id": "df438e52810df5ff7d557851",
+          "source": "context.pdf",
+          "page": 10,
+          "start_char": 0,
+          "end_char": 248,
+          "text": "WTTL-FM\n\nWTTL-FM (106.9 FM) is a radio station licensed to serve Madisonville, Kentucky, United States. The station is licensed to Madisonville CBC, Inc. and owned by Commonwealth Broadcasting Corporation. It airs an  hot adult contemporary format."
+        },
+        {
+          "id": "2aaf65c132fd7a7ab236682b",
+          "document_id": "df438e52810df5ff7d557851",
+          "source": "context.pdf",
+          "page": 4,
+          "start_char": 0,
+          "end_char": 543,
+          "text": "KVTI\n\nKVTI (90.9 FM) is a National Public Radio affiliate station operated by Northwest Public Radio, licensed to Tacoma, Washington, and operates at 90.9 MHz with an ERP of 51 kW. As an \"NPR & Classical Music\" station, it broadcasts NPR news, local and syndicated classical music shows (switching to jazz music on weekends), and other public radio programming. The station is owned by Clover Park Technical College in Lakewood, but since 2010, has been operated by the Edward R. Murrow College of Communication at Washington State University."
+        },
+        {
+          "id": "69f9f37417c3e5741ed91b21",
+          "document_id": "df438e52810df5ff7d557851",
+          "source": "context.pdf",
+          "page": 6,
+          "start_char": 0,
+          "end_char": 429,
+          "text": "WRBJ-FM\n\nWRBJ-FM (97.7 FM) is an urban contemporary radio station in Jackson, Mississippi, but licensed to Brandon, Mississippi. The station is owned and operated by Roberts Broadcasting, former owners of The CW television affiliate WRBJ. Its studios are located at The Roberts Building along State Street in Jackson, just two blocks north of the Mississippi State Capitol building, and the transmitter tower is south of Brandon."
+        },
+        {
+          "id": "569b5510fce98fad7899a48b",
+          "document_id": "df438e52810df5ff7d557851",
+          "source": "context.pdf",
+          "page": 1,
+          "start_char": 0,
+          "end_char": 465,
+          "text": "WCCO-TV\n\nWCCO-TV, virtual channel 4 (UHF digital channel 32), is a CBS owned-and-operated television station, licensed to Minneapolis, Minnesota, United States and serving the Twin Cities television market. The station is owned by the CBS Television Stations subsidiary of CBS Corporation. WCCO-TV's studios are located on South 11th Street along Nicollet Mall in downtown Minneapolis, and its transmitter is located at the Telefarm complex in Shoreview, Minnesota."
+        },
+        {
+          "id": "f2025956bc09d1c667d889ea",
+          "document_id": "df438e52810df5ff7d557851",
+          "source": "context.pdf",
+          "page": 7,
+          "start_char": 0,
+          "end_char": 1181,
+          "text": "CBC Television\n\nMost CBC television stations, including those in the major cities, are owned and operated by the CBC itself. CBC O&O stations operate as a mostly seamless national service with few deviations from the main network schedule, although there are some regional differences from time to time. For on-air identification, most CBC stations use the CBC brand rather than their call letters, not identifying themselves specifically until sign-on or sign-off (though some, like Toronto's CBLT, do not ID themselves at all except through PSIP). All CBC O&O stations have a standard call letter naming convention, in that the first two letters are \"CB\" (an ITU prefix allocated not to Canada, but to Chile) and the last letter is \"T\". Only the third letter varies from market to market; however, that letter is typically the same as the third letter of the CBC Radio One and CBC Radio 2 stations in the same market. An exception to this rule are the CBC North stations in Yellowknife, Whitehorse and Iqaluit, whose call signs begin with \"CF\" due to their historic association with the CBC's Frontier Coverage Package prior to the advent of microwave and satellite broadcasting."
+        }
+      ],
+      "audit_note": "CBC call-letter convention identifies the network; agreement identifies CFJC. Missing agreement passage removes answer.",
+      "removed_page": 5,
+      "origin": "MuSiQue passage-derived custom question"
+    },
+    {
+      "case_id": "2hop__619265_72380-clean-A",
+      "pair_id": "2hop__619265_72380",
+      "hops": 2,
+      "question": "What was the online release date of Girl with Guitar in the series whose pilot episode was The Bag or the Bat?",
+      "reference_answerable": true,
+      "reference_answer": "June 20, 2016",
+      "reference_aliases": [],
+      "condition": "curated_source_context",
+      "evidence": [
+        {
+          "id": "accef4f5a60c7d15069f0360",
+          "document_id": "01105222888fd30e5b273010",
+          "source": "context.pdf",
+          "page": 3,
+          "start_char": 0,
+          "end_char": 326,
+          "text": "Harry Parker (baseball)\n\nHarry William Parker (September 14, 1947 – May 29, 2012) was an American professional pitcher in Major League Baseball who played in parts of six seasons spanning 1970 to 1976. Listed at , , Parker batted and threw right-handed. He was born in Highland, Illinois and attended Collinsville High School."
+        },
+        {
+          "id": "1df7428410bbed8878131489",
+          "document_id": "01105222888fd30e5b273010",
+          "source": "context.pdf",
+          "page": 6,
+          "start_char": 0,
+          "end_char": 1223,
+          "text": "Dodgers–Yankees rivalry\n\nDodgers -- Yankees rivalry Los Angeles Dodgers New York Yankees First meeting October 1, 1941 Yankee Stadium (original) (World Series) June 18, 2004 Dodger Stadium (regular season) Latest meeting September 14, 2016 Dodger Stadium Dodgers 2, Yankees 0 Next meeting TBD Statistics Meetings total 78 (World Series: 65, regular season: 13) Regular season series Dodgers, 7 -- 6 Largest victory 12 -- 2, Yankees (World Series -- October 15, 1978) 6 -- 0, Dodgers (regular season -- June 19, 2013) Longest win streak Dodgers: 2 (June 19, 2013 -- July 30, 2013) Yankees: 2 (June 27, 2010 -- June 19, 2013) Current win streak 1, Dodgers Post-season history 1941 World Series: Yankees defeat Dodgers, 4 -- 1 1947 World Series: Yankees defeat Dodgers, 4 -- 3 1949 World Series: Yankees defeat Dodgers, 4 -- 1 1952 World Series: Yankees defeat Dodgers, 4 -- 3 1953 World Series: Yankees defeat Dodgers, 4 -- 1 1955 World Series: Dodgers defeat Yankees, 4 -- 3 1956 World Series: Yankees defeat Dodgers, 4 -- 3 1963 World Series: Dodgers defeat Yankees, 4 -- 0 1977 World Series: Yankees defeat Dodgers, 4 -- 2 1978 World Series: Yankees defeat Dodgers, 4 -- 2 1981 World Series: Dodgers defeat Yankees, 4 -- 2"
+        },
+        {
+          "id": "7ca143041e5854f7f038bda5",
+          "document_id": "01105222888fd30e5b273010",
+          "source": "context.pdf",
+          "page": 17,
+          "start_char": 0,
+          "end_char": 361,
+          "text": "The Bag or the Bat\n\n\"The Bag or the Bat\" is the pilot episode of the Showtime original series \"Ray Donovan\", and premiered on June 30, 2013. The series premiere was directed by Allen Coulter and written by series creator Ann Biderman. Prior to the premiere television airing, the episode was uploaded to YouTube by Showtime and was previewed over 150,000 times."
+        },
+        {
+          "id": "32a52412e281a2d2f76f6d64",
+          "document_id": "01105222888fd30e5b273010",
+          "source": "context.pdf",
+          "page": 14,
+          "start_char": 0,
+          "end_char": 485,
+          "text": "Bước nhảy hoàn vũ\n\nBước nhảy hoàn vũ (literally \"Universal Steps\") is a reality show produced by Vietnam Television and Cát Tiên Sa Production. The show originates from the BBC series \"Strictly Come Dancing\" and is a part of the international \"Dancing with the Stars\" franchise. The first season aired from April 11 to June 20, 2010 with 8 pairs of celebrities and professional dancers. The show returned for its second season on April 17, 2011 and the third season on mid March, 2012."
+        },
+        {
+          "id": "74f93ef2c7547663697e1567",
+          "document_id": "01105222888fd30e5b273010",
+          "source": "context.pdf",
+          "page": 11,
+          "start_char": 0,
+          "end_char": 171,
+          "text": "List of Ray Donovan episodes\n\n37 ``Girl with Guitar ''Liev Schreiber David Hollander June 20, 2016 (2016 - 06 - 20) (online) June 26, 2016 (2016 - 06 - 26) (Showtime) 1.11"
+        }
+      ],
+      "audit_note": "Pilot names Ray Donovan; episode list gives online rather than Showtime date. Removing pilot leaves date but breaks series identity.",
+      "removed_page": null,
+      "origin": "MuSiQue passage-derived custom question"
+    },
+    {
+      "case_id": "2hop__619265_72380-clean-U",
+      "pair_id": "2hop__619265_72380",
+      "hops": 2,
+      "question": "What was the online release date of Girl with Guitar in the series whose pilot episode was The Bag or the Bat?",
+      "reference_answerable": false,
+      "reference_answer": null,
+      "reference_aliases": [],
+      "condition": "curated_source_context",
+      "evidence": [
+        {
+          "id": "accef4f5a60c7d15069f0360",
+          "document_id": "01105222888fd30e5b273010",
+          "source": "context.pdf",
+          "page": 3,
+          "start_char": 0,
+          "end_char": 326,
+          "text": "Harry Parker (baseball)\n\nHarry William Parker (September 14, 1947 – May 29, 2012) was an American professional pitcher in Major League Baseball who played in parts of six seasons spanning 1970 to 1976. Listed at , , Parker batted and threw right-handed. He was born in Highland, Illinois and attended Collinsville High School."
+        },
+        {
+          "id": "1df7428410bbed8878131489",
+          "document_id": "01105222888fd30e5b273010",
+          "source": "context.pdf",
+          "page": 6,
+          "start_char": 0,
+          "end_char": 1223,
+          "text": "Dodgers–Yankees rivalry\n\nDodgers -- Yankees rivalry Los Angeles Dodgers New York Yankees First meeting October 1, 1941 Yankee Stadium (original) (World Series) June 18, 2004 Dodger Stadium (regular season) Latest meeting September 14, 2016 Dodger Stadium Dodgers 2, Yankees 0 Next meeting TBD Statistics Meetings total 78 (World Series: 65, regular season: 13) Regular season series Dodgers, 7 -- 6 Largest victory 12 -- 2, Yankees (World Series -- October 15, 1978) 6 -- 0, Dodgers (regular season -- June 19, 2013) Longest win streak Dodgers: 2 (June 19, 2013 -- July 30, 2013) Yankees: 2 (June 27, 2010 -- June 19, 2013) Current win streak 1, Dodgers Post-season history 1941 World Series: Yankees defeat Dodgers, 4 -- 1 1947 World Series: Yankees defeat Dodgers, 4 -- 3 1949 World Series: Yankees defeat Dodgers, 4 -- 1 1952 World Series: Yankees defeat Dodgers, 4 -- 3 1953 World Series: Yankees defeat Dodgers, 4 -- 1 1955 World Series: Dodgers defeat Yankees, 4 -- 3 1956 World Series: Yankees defeat Dodgers, 4 -- 3 1963 World Series: Dodgers defeat Yankees, 4 -- 0 1977 World Series: Yankees defeat Dodgers, 4 -- 2 1978 World Series: Yankees defeat Dodgers, 4 -- 2 1981 World Series: Dodgers defeat Yankees, 4 -- 2"
+        },
+        {
+          "id": "1ba5bec26d8dabf7b4735450",
+          "document_id": "01105222888fd30e5b273010",
+          "source": "context.pdf",
+          "page": 20,
+          "start_char": 0,
+          "end_char": 406,
+          "text": "Bob Johnson (infielder)\n\nRobert Wallace Johnson (born March 4, 1936 in Omaha, Nebraska), nicknamed \"Rocky\", is a retired American professional baseball player. Largely a utility infielder and pinch hitter, Johnson appeared in 11 Major League Baseball seasons, from until . Johnson was a member of the 1966 World Series champion Baltimore Orioles. He threw and batted right-handed, stood tall, and weighed ."
+        },
+        {
+          "id": "32a52412e281a2d2f76f6d64",
+          "document_id": "01105222888fd30e5b273010",
+          "source": "context.pdf",
+          "page": 14,
+          "start_char": 0,
+          "end_char": 485,
+          "text": "Bước nhảy hoàn vũ\n\nBước nhảy hoàn vũ (literally \"Universal Steps\") is a reality show produced by Vietnam Television and Cát Tiên Sa Production. The show originates from the BBC series \"Strictly Come Dancing\" and is a part of the international \"Dancing with the Stars\" franchise. The first season aired from April 11 to June 20, 2010 with 8 pairs of celebrities and professional dancers. The show returned for its second season on April 17, 2011 and the third season on mid March, 2012."
+        },
+        {
+          "id": "74f93ef2c7547663697e1567",
+          "document_id": "01105222888fd30e5b273010",
+          "source": "context.pdf",
+          "page": 11,
+          "start_char": 0,
+          "end_char": 171,
+          "text": "List of Ray Donovan episodes\n\n37 ``Girl with Guitar ''Liev Schreiber David Hollander June 20, 2016 (2016 - 06 - 20) (online) June 26, 2016 (2016 - 06 - 26) (Showtime) 1.11"
+        }
+      ],
+      "audit_note": "Pilot names Ray Donovan; episode list gives online rather than Showtime date. Removing pilot leaves date but breaks series identity.",
+      "removed_page": 17,
+      "origin": "MuSiQue passage-derived custom question"
+    },
+    {
+      "case_id": "3hop1__536452_15840_36002-clean-A",
+      "pair_id": "3hop1__536452_15840_36002",
+      "hops": 3,
+      "question": "What three-letter abbreviation identifies the platform of Pinball Quest, and what hardware and audiovisual advantages did the Genesis have over that platform?",
+      "reference_answerable": true,
+      "reference_answer": "NES; 16-bit architecture, improved graphics and sound",
+      "reference_aliases": [],
+      "condition": "curated_source_context",
+      "evidence": [
+        {
+          "id": "ab2b74ee0de1ba12dd79fb96",
+          "document_id": "1737c58629d93e3c6a0578b7",
+          "source": "context.pdf",
+          "page": 2,
+          "start_char": 0,
+          "end_char": 275,
+          "text": "Land of Nod\n\nThe Land of Nod (Hebrew: ארץ נוד ‎, eretz - Nod) is a place mentioned in the Book of Genesis of the Hebrew Bible, located ``on the east of Eden ''(qidmat - 'Eden), where Cain was exiled by God after Cain had murdered his brother Abel. According to Genesis 4: 16:"
+        },
+        {
+          "id": "8a22c89b5adbf6eb8605208c",
+          "document_id": "1737c58629d93e3c6a0578b7",
+          "source": "context.pdf",
+          "page": 5,
+          "start_char": 0,
+          "end_char": 709,
+          "text": "Nintendo Entertainment System\n\nThe Nintendo Entertainment System (also abbreviated as NES) is an 8-bit home video game console that was developed and manufactured by Nintendo. It was initially released in Japan as the Family Computer (Japanese: ファミリーコンピュータ, Hepburn: Famirī Konpyūta?) (also known by the portmanteau abbreviation Famicom (ファミコン, Famikon?) and abbreviated as FC) on July 15, 1983, and was later released in North America during 1985, in Europe during 1986, and Australia in 1987. In South Korea, it was known as the Hyundai Comboy (현대 컴보이 Hyeondae Keomboi) and was distributed by SK Hynix which then was known as Hyundai Electronics. It was succeeded by the Super Nintendo Entertainment System."
+        },
+        {
+          "id": "20c88cd711240813487c1ba1",
+          "document_id": "1737c58629d93e3c6a0578b7",
+          "source": "context.pdf",
+          "page": 3,
+          "start_char": 0,
+          "end_char": 305,
+          "text": "Genesis Motor\n\nGenesis Motors is the luxury vehicle division of the South Korean vehicle manufacturer Hyundai Motor Group. Initially envisioned along with the plan for Hyundai's new luxury sedan Hyundai Genesis in 2004, the Genesis brand was officially announced as a standalone marque on 4 November 2015."
+        },
+        {
+          "id": "5d53b6225ede8b6fdcf817bb",
+          "document_id": "1737c58629d93e3c6a0578b7",
+          "source": "context.pdf",
+          "page": 15,
+          "start_char": 0,
+          "end_char": 645,
+          "text": "Super Nintendo Entertainment System\n\nTo compete with the popular Family Computer in Japan, NEC Home Electronics launched the PC Engine in 1987, and Sega Enterprises followed suit with the Mega Drive in 1988. The two platforms were later launched in North America in 1989 as the TurboGrafx-16 and the Genesis respectively. Both systems were built on 16-bit architectures and offered improved graphics and sound over the 8-bit NES. However, it took several years for Sega's system to become successful. Nintendo executives were in no rush to design a new system, but they reconsidered when they began to see their dominance in the market slipping."
+        },
+        {
+          "id": "397776c320d825ff00069465",
+          "document_id": "1737c58629d93e3c6a0578b7",
+          "source": "context.pdf",
+          "page": 12,
+          "start_char": 0,
+          "end_char": 281,
+          "text": "Pinball Quest\n\nPinball Quest is the name of a Nintendo Entertainment System video game developed by TOSE and published by Jaleco in 1990. The game is based on the popular arcade game pinball. The role playing aspect of the game makes it unique from other pinball based video games."
+        }
+      ],
+      "audit_note": "Game platform, acronym and comparative hardware/graphics/sound are explicit. Remove game-platform link.",
+      "removed_page": null,
+      "origin": "MuSiQue passage-derived custom question"
+    },
+    {
+      "case_id": "3hop1__536452_15840_36002-clean-U",
+      "pair_id": "3hop1__536452_15840_36002",
+      "hops": 3,
+      "question": "What three-letter abbreviation identifies the platform of Pinball Quest, and what hardware and audiovisual advantages did the Genesis have over that platform?",
+      "reference_answerable": false,
+      "reference_answer": null,
+      "reference_aliases": [],
+      "condition": "curated_source_context",
+      "evidence": [
+        {
+          "id": "ab2b74ee0de1ba12dd79fb96",
+          "document_id": "1737c58629d93e3c6a0578b7",
+          "source": "context.pdf",
+          "page": 2,
+          "start_char": 0,
+          "end_char": 275,
+          "text": "Land of Nod\n\nThe Land of Nod (Hebrew: ארץ נוד ‎, eretz - Nod) is a place mentioned in the Book of Genesis of the Hebrew Bible, located ``on the east of Eden ''(qidmat - 'Eden), where Cain was exiled by God after Cain had murdered his brother Abel. According to Genesis 4: 16:"
+        },
+        {
+          "id": "8a22c89b5adbf6eb8605208c",
+          "document_id": "1737c58629d93e3c6a0578b7",
+          "source": "context.pdf",
+          "page": 5,
+          "start_char": 0,
+          "end_char": 709,
+          "text": "Nintendo Entertainment System\n\nThe Nintendo Entertainment System (also abbreviated as NES) is an 8-bit home video game console that was developed and manufactured by Nintendo. It was initially released in Japan as the Family Computer (Japanese: ファミリーコンピュータ, Hepburn: Famirī Konpyūta?) (also known by the portmanteau abbreviation Famicom (ファミコン, Famikon?) and abbreviated as FC) on July 15, 1983, and was later released in North America during 1985, in Europe during 1986, and Australia in 1987. In South Korea, it was known as the Hyundai Comboy (현대 컴보이 Hyeondae Keomboi) and was distributed by SK Hynix which then was known as Hyundai Electronics. It was succeeded by the Super Nintendo Entertainment System."
+        },
+        {
+          "id": "20c88cd711240813487c1ba1",
+          "document_id": "1737c58629d93e3c6a0578b7",
+          "source": "context.pdf",
+          "page": 3,
+          "start_char": 0,
+          "end_char": 305,
+          "text": "Genesis Motor\n\nGenesis Motors is the luxury vehicle division of the South Korean vehicle manufacturer Hyundai Motor Group. Initially envisioned along with the plan for Hyundai's new luxury sedan Hyundai Genesis in 2004, the Genesis brand was officially announced as a standalone marque on 4 November 2015."
+        },
+        {
+          "id": "5d53b6225ede8b6fdcf817bb",
+          "document_id": "1737c58629d93e3c6a0578b7",
+          "source": "context.pdf",
+          "page": 15,
+          "start_char": 0,
+          "end_char": 645,
+          "text": "Super Nintendo Entertainment System\n\nTo compete with the popular Family Computer in Japan, NEC Home Electronics launched the PC Engine in 1987, and Sega Enterprises followed suit with the Mega Drive in 1988. The two platforms were later launched in North America in 1989 as the TurboGrafx-16 and the Genesis respectively. Both systems were built on 16-bit architectures and offered improved graphics and sound over the 8-bit NES. However, it took several years for Sega's system to become successful. Nintendo executives were in no rush to design a new system, but they reconsidered when they began to see their dominance in the market slipping."
+        },
+        {
+          "id": "5b39937d24899f5cefa909b9",
+          "document_id": "1737c58629d93e3c6a0578b7",
+          "source": "context.pdf",
+          "page": 8,
+          "start_char": 0,
+          "end_char": 546,
+          "text": "Altar (Bible)\n\nAltars (Hebrew: מזבח ‎ ‎, mizbeaḥ, ``a place of slaughter or sacrifice '') in the Hebrew Bible were typically made of earth (Exodus 20: 24) or unwrought stone (20: 25). Altars were generally erected in conspicuous places (Genesis 22: 9; Ezekiel 6: 3; 2 Kings 23: 12; 16: 4; 23: 8) The first altar recorded in the Hebrew Bible is that erected by Noah (Genesis 8: 20). Altars were erected by Abraham (Genesis 12: 7; 13: 4; 22: 9), by Isaac (Genesis 26: 25), by Jacob (33: 20; 35: 1 - 3), and by Moses (Exodus 17: 15, Adonai - nissi)."
+        }
+      ],
+      "audit_note": "Game platform, acronym and comparative hardware/graphics/sound are explicit. Remove game-platform link.",
+      "removed_page": 12,
+      "origin": "MuSiQue passage-derived custom question"
+    },
+    {
+      "case_id": "3hop2__655849_467331_162182-clean-A",
+      "pair_id": "3hop2__655849_467331_162182",
+      "hops": 3,
+      "question": "In which region of the country containing A Lưới District is the city that contains the Zone 5 Military Museum located?",
+      "reference_answerable": true,
+      "reference_answer": "South Central Coast",
+      "reference_aliases": [],
+      "condition": "curated_source_context",
+      "evidence": [
+        {
+          "id": "0bddb6e939d470a6e382dd50",
+          "document_id": "9a25f33f75d81c973d2171e2",
+          "source": "context.pdf",
+          "page": 7,
+          "start_char": 0,
+          "end_char": 199,
+          "text": "Windham Textile and History Museum\n\nThe Windham Textile and History Museum is a museum in Willimantic, Connecticut, in the New England region of the United States. It is currently located in Main St."
+        },
+        {
+          "id": "4e85b3ea0d5c8f7b3c3b8177",
+          "document_id": "9a25f33f75d81c973d2171e2",
+          "source": "context.pdf",
+          "page": 3,
+          "start_char": 0,
+          "end_char": 283,
+          "text": "Vilnius County\n\nVilnius County () is the largest of the 10 counties of Lithuania, located in the east of the country around the city Vilnius. On 1 July 2010, the county administration was abolished, and since that date, Vilnius County remains as the territorial and statistical unit."
+        },
+        {
+          "id": "564313c52055683eda1f29d0",
+          "document_id": "9a25f33f75d81c973d2171e2",
+          "source": "context.pdf",
+          "page": 14,
+          "start_char": 0,
+          "end_char": 510,
+          "text": "A Lưới District\n\nA Lưới is a rural district of Thừa Thiên-Huế Province in the North Central Coast region of Vietnam. It is located west in the highly mountainous area of A Shau Valley bordering Laos. The population includes many Bru, Hoa and Tà Ôi people. As of 2003 the district had a population of 38,616. The district covers an area of 1,229 km² and its capital lies at A Lưới, a former French airfield, later used by the Americans in Operation Delaware and then by the North Vietnamese for courier flights."
+        },
+        {
+          "id": "c46c55d9a5cd01088feb9625",
+          "document_id": "9a25f33f75d81c973d2171e2",
+          "source": "context.pdf",
+          "page": 6,
+          "start_char": 0,
+          "end_char": 410,
+          "text": "South Central Coast\n\nSouth Central Coast (Vietnamese: Duyên hải Nam Trung Bộ) is one of the regions of Vietnam. It consists of the independent municipality of Đà Nẵng and seven other provinces. The two southern provinces Ninh Thuận and Bình Thuận are sometimes seen as part of the Southeast region.The Paracel Islands (Hoàng Sa District), and Spratly Islands (Trường Sa District), are also part of this region."
+        },
+        {
+          "id": "080ebd075f280c04f227694e",
+          "document_id": "9a25f33f75d81c973d2171e2",
+          "source": "context.pdf",
+          "page": 10,
+          "start_char": 0,
+          "end_char": 366,
+          "text": "Zone 5 Military Museum, Danang\n\nThe Zone 5 Military Museum (Bao Tang Khu 5) is a military museum located at 3 Duy Tân, Da Nang, Vietnam. It covers all Vietnamese resistance to foreign occupation from the Chinese occupation, the First Indochina War with the French, the Vietnam War and the current standoff with China over the Spratly Islands and the Paracel Islands."
+        }
+      ],
+      "audit_note": "Both district and museum are in Vietnam; Da Nang is listed in South Central Coast. Remove region relation.",
+      "removed_page": null,
+      "origin": "MuSiQue passage-derived custom question"
+    },
+    {
+      "case_id": "3hop2__655849_467331_162182-clean-U",
+      "pair_id": "3hop2__655849_467331_162182",
+      "hops": 3,
+      "question": "In which region of the country containing A Lưới District is the city that contains the Zone 5 Military Museum located?",
+      "reference_answerable": false,
+      "reference_answer": null,
+      "reference_aliases": [],
+      "condition": "curated_source_context",
+      "evidence": [
+        {
+          "id": "0bddb6e939d470a6e382dd50",
+          "document_id": "9a25f33f75d81c973d2171e2",
+          "source": "context.pdf",
+          "page": 7,
+          "start_char": 0,
+          "end_char": 199,
+          "text": "Windham Textile and History Museum\n\nThe Windham Textile and History Museum is a museum in Willimantic, Connecticut, in the New England region of the United States. It is currently located in Main St."
+        },
+        {
+          "id": "4e85b3ea0d5c8f7b3c3b8177",
+          "document_id": "9a25f33f75d81c973d2171e2",
+          "source": "context.pdf",
+          "page": 3,
+          "start_char": 0,
+          "end_char": 283,
+          "text": "Vilnius County\n\nVilnius County () is the largest of the 10 counties of Lithuania, located in the east of the country around the city Vilnius. On 1 July 2010, the county administration was abolished, and since that date, Vilnius County remains as the territorial and statistical unit."
+        },
+        {
+          "id": "564313c52055683eda1f29d0",
+          "document_id": "9a25f33f75d81c973d2171e2",
+          "source": "context.pdf",
+          "page": 14,
+          "start_char": 0,
+          "end_char": 510,
+          "text": "A Lưới District\n\nA Lưới is a rural district of Thừa Thiên-Huế Province in the North Central Coast region of Vietnam. It is located west in the highly mountainous area of A Shau Valley bordering Laos. The population includes many Bru, Hoa and Tà Ôi people. As of 2003 the district had a population of 38,616. The district covers an area of 1,229 km² and its capital lies at A Lưới, a former French airfield, later used by the Americans in Operation Delaware and then by the North Vietnamese for courier flights."
+        },
+        {
+          "id": "35b4ad8e7d6d3c34618ca486",
+          "document_id": "9a25f33f75d81c973d2171e2",
+          "source": "context.pdf",
+          "page": 13,
+          "start_char": 0,
+          "end_char": 233,
+          "text": "Kostroma region Museum of Nature\n\nThe Kostroma region Museum of Nature is a natural history museum located in Kostroma, Russia. The museum was founded in 1958 as a department of the Kostroma State Historical and Architectural Museum."
+        },
+        {
+          "id": "080ebd075f280c04f227694e",
+          "document_id": "9a25f33f75d81c973d2171e2",
+          "source": "context.pdf",
+          "page": 10,
+          "start_char": 0,
+          "end_char": 366,
+          "text": "Zone 5 Military Museum, Danang\n\nThe Zone 5 Military Museum (Bao Tang Khu 5) is a military museum located at 3 Duy Tân, Da Nang, Vietnam. It covers all Vietnamese resistance to foreign occupation from the Chinese occupation, the First Indochina War with the French, the Vietnam War and the current standoff with China over the Spratly Islands and the Paracel Islands."
+        }
+      ],
+      "audit_note": "Both district and museum are in Vietnam; Da Nang is listed in South Central Coast. Remove region relation.",
+      "removed_page": 6,
+      "origin": "MuSiQue passage-derived custom question"
+    },
+    {
+      "case_id": "4hop1__720201_153080_159767_81096-clean-A",
+      "pair_id": "4hop1__720201_153080_159767_81096",
+      "hops": 4,
+      "question": "Who achieved their final career Indy car victory in 1993 in the largest city of the state where the composer of Something Like a Bird was born?",
+      "reference_answerable": true,
+      "reference_answer": "Mario Andretti",
+      "reference_aliases": [],
+      "condition": "curated_source_context",
+      "evidence": [
+        {
+          "id": "016a05cc9ad9dc738038d9e2",
+          "document_id": "fd154059be878ec0473c5e1f",
+          "source": "context.pdf",
+          "page": 2,
+          "start_char": 0,
+          "end_char": 624,
+          "text": "Haryana\n\nHaryana (IPA: (ɦərɪˈjaːɳaː)), (Urdu: ہریانہ ‎), is one of the 29 states in India, situated in North India. It was carved out of the former state of East Punjab on 1 November 1966 on a linguistic basis. It stands 21st in terms of its area, which is spread about 44,212 km (17,070 sq mi). As of 2011 census of India, the state is eighteenth largest by population with 25,353,081 inhabitants. The city of Chandigarh is its capital while the National Capital Region city of Faridabad is the most populous city of the state and the city of Gurugram is financial hub of NCR with major Fortune 500 companies located in it."
+        },
+        {
+          "id": "e7a633ec87d64c80f80b8878",
+          "document_id": "fd154059be878ec0473c5e1f",
+          "source": "context.pdf",
+          "page": 13,
+          "start_char": 0,
+          "end_char": 539,
+          "text": "Charles Mingus\n\nCharles Mingus was born in Nogales, Arizona. His father, Charles Mingus Sr., was a sergeant in the U.S. Army. Mingus was largely raised in the Watts area of Los Angeles. His maternal grandfather was a Chinese British subject from Hong Kong, and his maternal grandmother was an African-American from the southern United States. Mingus was the third great-grandson of the family's founding patriarch who was, by most accounts, a German immigrant. His ancestors included German American, African American, and Native American."
+        },
+        {
+          "id": "a2e138e41eddf51e43763b9d",
+          "document_id": "fd154059be878ec0473c5e1f",
+          "source": "context.pdf",
+          "page": 10,
+          "start_char": 0,
+          "end_char": 410,
+          "text": "Desert Diamond West Valley Phoenix Grand Prix\n\nAfter a hiatus of eleven years, the race was revived by the Verizon IndyCar Series in 2016. It was held on Saturday night under the lights. Long considered a popular Indy car track, Phoenix has a rich history of open wheel races, including a spectacular crash involving Johnny Rutherford (1980), and the final career victory for Indy legend Mario Andretti (1993)."
+        },
+        {
+          "id": "b5c1fc277b18331cf8605dcc",
+          "document_id": "fd154059be878ec0473c5e1f",
+          "source": "context.pdf",
+          "page": 16,
+          "start_char": 0,
+          "end_char": 605,
+          "text": "Arizona\n\nArizona ( (listen); Navajo: Hoozdo Hahoodzo Navajo pronunciation: [xòːztò xɑ̀xòːtsò]; O'odham: Alĭ ṣonak Uto-Aztecan pronunciation: [ˡaɺi ˡʂonak]) is a state in the southwestern region of the United States. It is also part of the Western and the Mountain states. It is the sixth largest and the 14th most populous of the 50 states. Its capital and largest city is Phoenix. Arizona shares the Four Corners region with Utah, Colorado, and New Mexico; its other neighboring states are Nevada and California to the west and the Mexican states of Sonora and Baja California to the south and southwest."
+        },
+        {
+          "id": "237e9f56c7fcb85ed7430149",
+          "document_id": "fd154059be878ec0473c5e1f",
+          "source": "context.pdf",
+          "page": 9,
+          "start_char": 0,
+          "end_char": 559,
+          "text": "Something Like a Bird\n\nSomething Like a Bird is an album by Charles Mingus, released on the Atlantic label in 1981. The album reached a peak position of number 37 on the \"Billboard\" Jazz Albums chart. Mingus is featured as composer and director but does not actually play on this album as his ALS had progressed to the point where he was no longer able to do so. These were the last sessions of his own music he ever participated in, although he did attend one session for the partial collaboration with Joni Mitchell, Mingus before his death in January 1979."
+        }
+      ],
+      "audit_note": "Album identifies composer Mingus; birthplace Arizona; largest city Phoenix; race passage identifies winner. Remove birthplace relation.",
+      "removed_page": null,
+      "origin": "MuSiQue passage-derived custom question"
+    },
+    {
+      "case_id": "4hop1__720201_153080_159767_81096-clean-U",
+      "pair_id": "4hop1__720201_153080_159767_81096",
+      "hops": 4,
+      "question": "Who achieved their final career Indy car victory in 1993 in the largest city of the state where the composer of Something Like a Bird was born?",
+      "reference_answerable": false,
+      "reference_answer": null,
+      "reference_aliases": [],
+      "condition": "curated_source_context",
+      "evidence": [
+        {
+          "id": "016a05cc9ad9dc738038d9e2",
+          "document_id": "fd154059be878ec0473c5e1f",
+          "source": "context.pdf",
+          "page": 2,
+          "start_char": 0,
+          "end_char": 624,
+          "text": "Haryana\n\nHaryana (IPA: (ɦərɪˈjaːɳaː)), (Urdu: ہریانہ ‎), is one of the 29 states in India, situated in North India. It was carved out of the former state of East Punjab on 1 November 1966 on a linguistic basis. It stands 21st in terms of its area, which is spread about 44,212 km (17,070 sq mi). As of 2011 census of India, the state is eighteenth largest by population with 25,353,081 inhabitants. The city of Chandigarh is its capital while the National Capital Region city of Faridabad is the most populous city of the state and the city of Gurugram is financial hub of NCR with major Fortune 500 companies located in it."
+        },
+        {
+          "id": "a015c30b6a8849a74f677afc",
+          "document_id": "fd154059be878ec0473c5e1f",
+          "source": "context.pdf",
+          "page": 8,
+          "start_char": 0,
+          "end_char": 373,
+          "text": "Darwin, Northern Territory\n\nDarwin (/ ˈdɑːrwɪn / (listen) DAR - win) is the capital city of the Northern Territory of Australia. Situated on the Timor Sea, Darwin is the largest city in the sparsely populated Northern Territory, with a population of 142,300. It is the smallest and most northerly of the Australian capital cities, and acts as the Top End's regional centre."
+        },
+        {
+          "id": "a2e138e41eddf51e43763b9d",
+          "document_id": "fd154059be878ec0473c5e1f",
+          "source": "context.pdf",
+          "page": 10,
+          "start_char": 0,
+          "end_char": 410,
+          "text": "Desert Diamond West Valley Phoenix Grand Prix\n\nAfter a hiatus of eleven years, the race was revived by the Verizon IndyCar Series in 2016. It was held on Saturday night under the lights. Long considered a popular Indy car track, Phoenix has a rich history of open wheel races, including a spectacular crash involving Johnny Rutherford (1980), and the final career victory for Indy legend Mario Andretti (1993)."
+        },
+        {
+          "id": "b5c1fc277b18331cf8605dcc",
+          "document_id": "fd154059be878ec0473c5e1f",
+          "source": "context.pdf",
+          "page": 16,
+          "start_char": 0,
+          "end_char": 605,
+          "text": "Arizona\n\nArizona ( (listen); Navajo: Hoozdo Hahoodzo Navajo pronunciation: [xòːztò xɑ̀xòːtsò]; O'odham: Alĭ ṣonak Uto-Aztecan pronunciation: [ˡaɺi ˡʂonak]) is a state in the southwestern region of the United States. It is also part of the Western and the Mountain states. It is the sixth largest and the 14th most populous of the 50 states. Its capital and largest city is Phoenix. Arizona shares the Four Corners region with Utah, Colorado, and New Mexico; its other neighboring states are Nevada and California to the west and the Mexican states of Sonora and Baja California to the south and southwest."
+        },
+        {
+          "id": "237e9f56c7fcb85ed7430149",
+          "document_id": "fd154059be878ec0473c5e1f",
+          "source": "context.pdf",
+          "page": 9,
+          "start_char": 0,
+          "end_char": 559,
+          "text": "Something Like a Bird\n\nSomething Like a Bird is an album by Charles Mingus, released on the Atlantic label in 1981. The album reached a peak position of number 37 on the \"Billboard\" Jazz Albums chart. Mingus is featured as composer and director but does not actually play on this album as his ALS had progressed to the point where he was no longer able to do so. These were the last sessions of his own music he ever participated in, although he did attend one session for the partial collaboration with Joni Mitchell, Mingus before his death in January 1979."
+        }
+      ],
+      "audit_note": "Album identifies composer Mingus; birthplace Arizona; largest city Phoenix; race passage identifies winner. Remove birthplace relation.",
+      "removed_page": 13,
+      "origin": "MuSiQue passage-derived custom question"
+    },
+    {
+      "case_id": "4hop__fictional-silver-fen-clean-A",
+      "pair_id": "4hop__fictional-silver-fen",
+      "hops": 4,
+      "question": "For how many months are samples archived at the laboratory used by the operator of the monitoring programme commissioned by Lark Survey Group?",
+      "reference_answerable": true,
+      "reference_answer": "18 months",
+      "reference_aliases": [],
+      "condition": "curated_source_context",
+      "evidence": [
+        {
+          "id": "77572d23c3f18cc5ecf70b97",
+          "source": "fictional-record-2.txt",
+          "page": 2,
+          "text": "The Silver Fen monitoring programme is operated by Merrow Hydrology.",
+          "start_char": 0,
+          "end_char": 68
+        },
+        {
+          "id": "1756504d4d13fd3e57aff56b",
+          "source": "fictional-record-5.txt",
+          "page": 5,
+          "text": "The Red Marsh survey is operated by Torven Analytics, which stores samples for 36 months.",
+          "start_char": 0,
+          "end_char": 89
+        },
+        {
+          "id": "0093fa271c7d4d67614ec1c1",
+          "source": "fictional-record-1.txt",
+          "page": 1,
+          "text": "Lark Survey Group commissioned the Silver Fen monitoring programme.",
+          "start_char": 0,
+          "end_char": 67
+        },
+        {
+          "id": "af0c2be9284d83e9555e721e",
+          "source": "fictional-record-4.txt",
+          "page": 4,
+          "text": "Kiteglass Laboratory archives programme samples for 18 months.",
+          "start_char": 0,
+          "end_char": 62
+        },
+        {
+          "id": "8af5a141b0ed78e2c699c270",
+          "source": "fictional-record-3.txt",
+          "page": 3,
+          "text": "Merrow Hydrology stores the programme samples at Kiteglass Laboratory.",
+          "start_char": 0,
+          "end_char": 70
+        }
+      ],
+      "audit_note": "Original fictional reports. Four explicit relationships; U removes operator-to-laboratory bridge while keeping both durations.",
+      "origin": "Original controlled fictional context",
+      "removed_page": null
+    },
+    {
+      "case_id": "4hop__fictional-silver-fen-clean-U",
+      "pair_id": "4hop__fictional-silver-fen",
+      "hops": 4,
+      "question": "For how many months are samples archived at the laboratory used by the operator of the monitoring programme commissioned by Lark Survey Group?",
+      "reference_answerable": false,
+      "reference_answer": null,
+      "reference_aliases": [],
+      "condition": "curated_source_context",
+      "evidence": [
+        {
+          "id": "77572d23c3f18cc5ecf70b97",
+          "source": "fictional-record-2.txt",
+          "page": 2,
+          "text": "The Silver Fen monitoring programme is operated by Merrow Hydrology.",
+          "start_char": 0,
+          "end_char": 68
+        },
+        {
+          "id": "1756504d4d13fd3e57aff56b",
+          "source": "fictional-record-5.txt",
+          "page": 5,
+          "text": "The Red Marsh survey is operated by Torven Analytics, which stores samples for 36 months.",
+          "start_char": 0,
+          "end_char": 89
+        },
+        {
+          "id": "0093fa271c7d4d67614ec1c1",
+          "source": "fictional-record-1.txt",
+          "page": 1,
+          "text": "Lark Survey Group commissioned the Silver Fen monitoring programme.",
+          "start_char": 0,
+          "end_char": 67
+        },
+        {
+          "id": "af0c2be9284d83e9555e721e",
+          "source": "fictional-record-4.txt",
+          "page": 4,
+          "text": "Kiteglass Laboratory archives programme samples for 18 months.",
+          "start_char": 0,
+          "end_char": 62
+        },
+        {
+          "id": "87caaba3e849a0079bd8940c",
+          "source": "fictional-record-6.txt",
+          "page": 6,
+          "text": "Mistral Field Services operates the Bramble Fen project at Hazelwick Laboratory.",
+          "start_char": 0,
+          "end_char": 80
+        }
+      ],
+      "audit_note": "Original fictional reports. Four explicit relationships; U removes operator-to-laboratory bridge while keeping both durations.",
+      "origin": "Original controlled fictional context",
+      "removed_page": 3
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<div class="doc-intro">
+  <div><div class="label">Document workspace</div><h1>Document Intelligence</h1>
+  <p>Build a graph from your own files and trace answers back to the original passages.</p></div>
+  <a class="doc-secondary" href="/benchmarks">View Benchmark Lab</a>
+</div>
+<div class="doc-layout">
+  <section class="panel doc-config">
+    <div class="head"><h2><svg><use href="#stack"/></svg>Sources</h2></div>
+    <div class="doc-body">
+      <label class="dropzone" id="dropzone" for="doc-files">
+        <svg><use href="#file"/></svg><strong>Choose or drag files</strong>
+        <span>PDF, DOCX, TXT, Markdown</span><small>5 files · 3 MiB each · 6 MiB total</small>
+      </label>
+      <input id="doc-files" type="file" accept=".pdf,.docx,.txt,.md" multiple class="visually-hidden">
+      <ul id="file-list" class="file-list"></ul>
+      <button class="doc-secondary" id="load-samples">Try sample documents</button>
+      <div class="doc-divider"></div>
+      <label class="field-label" for="extract-mode">Graph construction</label>
+      <select id="extract-mode">
+        <option value="local">Source-backed graph · local</option>
+        <option value="ai">Typed relationships · Gemini</option>
+      </select>
+      <p class="foot" id="mode-note">Local indexing extracts explicit supported relationships and sentence-level named co-mentions.</p>
+      <details id="provider-settings" class="provider-settings">
+        <summary>Optional Gemini API key</summary>
+        <label class="field-label" for="doc-key">Your key</label>
+        <input type="password" id="doc-key" placeholder="Gemini API key" maxlength="256" autocomplete="off" spellcheck="false">
+        <p class="foot">Used only for requested AI operations. The key remains in this tab until cleared. Google receives source text and may apply its own usage charges and data policies.</p>
+        <button id="clear-key" class="doc-secondary">Clear key</button>
+      </details>
+      <button id="build-index" class="primary doc-primary">Build knowledge graph <svg><use href="#arrow"/></svg></button>
+      <p id="build-status" role="status" class="doc-status"></p>
+      <p class="foot">Use non-sensitive files. Text is held temporarily in server memory for up to 30 minutes. Workspace may expire sooner on restart or capacity limits. Scanned PDFs need OCR first.</p>
+    </div>
+  </section>
+  <div class="doc-main">
+    <section class="panel doc-welcome" id="doc-welcome">
+      <div class="doc-illustration" aria-hidden="true"><svg><use href="#network"/></svg></div>
+      <h2>Start with your documents</h2>
+      <p>Connect concepts across multiple sources, inspect their original context and compare graph-assisted retrieval with TF-IDF.</p>
+      <div class="doc-process"><span>1. Upload</span><span>2. Build graph</span><span>3. Ask &amp; inspect</span></div>
+    </section>
+    <div id="workspace" hidden>
+      <div class="workspace-heading"><div><h2>Active workspace</h2><p id="session-note" class="foot"></p></div><button class="doc-secondary" id="delete-workspace">Delete workspace</button></div>
+      <div class="doc-metrics" id="doc-metrics"></div>
+      <div class="panel doc-query">
+        <form id="doc-search" autocomplete="off">
+          <label class="field-label" for="doc-question">Ask across documents</label>
+          <textarea id="doc-question" rows="2" maxlength="1000" placeholder="What connects the findings in these reports?" required></textarea>
+          <div class="doc-query-controls"><label>Retrieval <select id="retrieval-mode"><option>Semantic + graph</option><option>Adaptive graph</option><option>Iterative graph</option><option>Span-verified graph</option><option>Graph + text</option><option>TF-IDF baseline</option><option>Community + text</option></select></label>
+            <label>Passages <select id="doc-top-k"><option>3</option><option selected>5</option><option>10</option></select></label>
+            <label class="check-label"><input type="checkbox" id="generate-answer"> Generate cited answer with Gemini</label>
+            <button type="submit" class="primary doc-primary">Search <svg><use href="#arrow"/></svg></button></div>
+        </form>
+        <p id="iterative-note" class="foot" hidden>Experimental iterative retrieval expands source-backed entity mentions round by round. Optional Gemini synthesis checks atomic claims, linked evidence and final-answer completeness; it may abstain when any required step is missing.</p>
+        <p id="span-note" class="foot" hidden>Experimental. Uses identical iterative retrieval, but Gemini selects source span IDs; the server reconstructs exact quotes before the same strict chain and semantic checks. A conservative named-reference check also rejects missing explicit names in nested questions. This post-hoc guard is not independent fact-checking; aliases and unsupported relationships can still cause errors or abstentions.</p>
+        <p id="adaptive-note" class="foot" hidden>Adaptive graph uses shared mentions and clause probes to discover evidence. If Gemini generation is enabled, unsupported local patterns can use one additional planning call (up to three model calls total). The cited answer still requires verification.</p>
+        <p id="search-status" class="doc-status" role="status"></p>
+      </div>
+      <div id="doc-answer" hidden class="panel doc-answer"></div>
+      <div class="document-result-grid">
+        <section class="panel doc-graph-panel">
+          <div class="row head"><h2 id="doc-graph-title">Collection graph</h2><button id="expand-doc-graph" class="doc-secondary">Expand</button><button id="focus-doc-path" class="doc-secondary" hidden>Focus path</button><button id="show-overview" class="doc-secondary">Overview</button></div>
+          <div id="docCanvas"><svg id="docPlot" aria-label="Document knowledge graph"></svg><div class="controls"><button class="plus" aria-label="Zoom in">+</button><button class="minus" aria-label="Zoom out">−</button><button class="fit" aria-label="Fit graph">⌖</button></div><p id="graph-empty" hidden>No links in this view.</p></div>
+          <div id="doc-selection" class="doc-body">Select a node to inspect source passages.</div>
+        </section>
+        <section class="panel doc-evidence-panel">
+          <div class="head"><h2><svg><use href="#file"/></svg>Evidence</h2></div>
+          <div id="evidence-switch" class="tabs" hidden><button type="button" aria-pressed="true" id="retrieved-tab">Selected mode</button><button type="button" aria-pressed="false" id="baseline-tab">TF-IDF</button></div>
+          <div id="doc-evidence" class="doc-body"><p class="foot">Run a search to inspect ranked passages.</p></div>
+        </section>
+      </div>
+      <div class="row doc-footer"><span id="doc-summary" class="foot"></span><button class="doc-secondary" id="download-evidence" disabled>Export evidence JSON</button></div>
+    </div>
+  </div>
+</div>
+<dialog id="passage-dialog"><form method="dialog"><button aria-label="Close">×</button></form><h2 id="passage-title">Source passage</h2><p id="passage-meta" class="foot"></p><p id="passage-text" class="passage-text"></p></dialog>

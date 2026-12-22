@@ -1,0 +1,124 @@
+{
+  "cases": 108,
+  "overlap": {
+    "3": 43,
+    "4": 63,
+    "2": 2
+  },
+  "no_links_5": {
+    "complete": 10,
+    "recall": 0.52083,
+    "missing": {
+      "3": 26,
+      "4": 1,
+      "1": 17,
+      "2": 54,
+      "0": 10
+    },
+    "repeated_parents": 0,
+    "mean_chars": 2694,
+    "full_wins": 30,
+    "full_losses": 0
+  },
+  "heading_only_5": {
+    "complete": 36,
+    "recall": 0.65972,
+    "missing": {
+      "1": 25,
+      "4": 4,
+      "0": 36,
+      "3": 20,
+      "2": 23
+    },
+    "repeated_parents": 0,
+    "mean_chars": 2684,
+    "full_wins": 12,
+    "full_losses": 8
+  },
+  "discount_5": {
+    "complete": 36,
+    "recall": 0.69907,
+    "missing": {
+      "2": 23,
+      "4": 3,
+      "0": 36,
+      "3": 13,
+      "1": 33
+    },
+    "repeated_parents": 2,
+    "mean_chars": 2829,
+    "full_wins": 5,
+    "full_losses": 1
+  },
+  "full_5": {
+    "complete": 40,
+    "recall": 0.71296,
+    "missing": {
+      "2": 24,
+      "4": 4,
+      "0": 40,
+      "1": 30,
+      "3": 10
+    },
+    "repeated_parents": 3,
+    "mean_chars": 2844
+  },
+  "no_links_8": {
+    "complete": 17,
+    "recall": 0.6088,
+    "missing": {
+      "3": 14,
+      "4": 1,
+      "1": 29,
+      "2": 47,
+      "0": 17
+    },
+    "repeated_parents": 2,
+    "mean_chars": 4334,
+    "full_wins": 48,
+    "full_losses": 0
+  },
+  "heading_only_8": {
+    "complete": 54,
+    "recall": 0.78009,
+    "missing": {
+      "0": 54,
+      "4": 1,
+      "3": 10,
+      "1": 25,
+      "2": 18
+    },
+    "repeated_parents": 2,
+    "mean_chars": 4363,
+    "full_wins": 18,
+    "full_losses": 7
+  },
+  "discount_8": {
+    "complete": 62,
+    "recall": 0.82176,
+    "missing": {
+      "0": 62,
+      "4": 1,
+      "3": 8,
+      "2": 12,
+      "1": 25
+    },
+    "repeated_parents": 8,
+    "mean_chars": 4518,
+    "full_wins": 6,
+    "full_losses": 3
+  },
+  "full_8": {
+    "complete": 65,
+    "recall": 0.8287,
+    "missing": {
+      "0": 65,
+      "4": 1,
+      "2": 12,
+      "1": 22,
+      "3": 8
+    },
+    "repeated_parents": 8,
+    "mean_chars": 4525
+  }
+}

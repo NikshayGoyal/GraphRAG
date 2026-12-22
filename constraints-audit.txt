@@ -1,0 +1,18 @@
+# Direct packages used for the CPU audit, Python 3.12. Not a full environment lock.
+networkx==3.7
+httpx==0.28.1
+python-dotenv==1.2.2
+streamlit==1.68.0
+pyvis==0.3.2
+pandas==2.2.3
+pypdf==6.21.4
+python-docx==1.2.0
+scikit-learn==1.8.0
+fastapi==0.167.0
+uvicorn==0.56.0
+prometheus-client==0.26.0
+numpy==2.3.5
+onnxruntime==1.32.0
+tokenizers==0.23.3
+pytest==9.2.0
+scipy==1.17.0

@@ -1,0 +1,46 @@
+name: Tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+      - run: python evaluate.py --output /tmp/evaluation.json
+      - run: python -m pip check
+      - run: python -m benchmarks.link_audit check
+      - run: python -m benchmarks.link_audit check --transfer
+      - run: for f in src/*.js; do node --check "$f"; done
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-dev.txt -c constraints-audit.txt
+      - run: python -m pip check
+      - run: python -m pytest -q
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t graphrag-check .
+      - name: Check local service
+        run: |
+          set -eu
+          cid=$(docker run -d -p 127.0.0.1:8001:8000 graphrag-check)
+          trap 'docker logs "$cid"; docker rm -f "$cid"' EXIT
+          curl -fsS --retry 20 --retry-connrefused --retry-delay 2 http://127.0.0.1:8001/health
+          curl -fsS http://127.0.0.1:8001/documents -o /dev/null
+          curl -fsS http://127.0.0.1:8001/benchmarks -o /dev/null

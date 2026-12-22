@@ -1,0 +1,5 @@
+Total dataset: 7405
+Benchmark questions: 1000
+k=2 | Recall=64.25% | Complete=34.30% | Mean latency=4.35 ms
+k=3 | Recall=73.80% | Complete=51.00% | Mean latency=5.26 ms
+k=5 | Recall=84.25% | Complete=69.60% | Mean latency=4.90 ms

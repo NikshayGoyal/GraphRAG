@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "phase": "diagnostic",
+  "model": "gemini-3.1-flash-lite",
+  "suite_sha256": "01973ff0a78745eae4b9325fe7d3a3b120cf96eac1e0fe31bed3f7e8a9abb9ce",
+  "job_ids": [
+    "2hop__31326_31270-A-retrieved::Iterative graph",
+    "2hop__31326_31270-A-oracle::Iterative graph",
+    "2hop__66167_90991-A-retrieved::Iterative graph",
+    "2hop__66167_90991-A-oracle::Iterative graph",
+    "3hop1__848113_15840_36014-A-retrieved::Iterative graph",
+    "3hop1__848113_15840_36014-A-oracle::Iterative graph",
+    "3hop1__146155_131905_41948-A-retrieved::Iterative graph",
+    "3hop1__146155_131905_41948-A-oracle::Iterative graph",
+    "4hop2__567956_14670_8987_8529-A-retrieved::Iterative graph",
+    "4hop2__567956_14670_8987_8529-A-oracle::Iterative graph",
+    "4hop1__324759_378185_282674_759393-A-retrieved::Iterative graph",
+    "4hop1__324759_378185_282674_759393-A-oracle::Iterative graph"
+  ],
+  "initial_max_requests": 24,
+  "resume_count": 0,
+  "completed_jobs": 12,
+  "total_attempted_calls": 15
+}

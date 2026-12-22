@@ -1,0 +1,34 @@
+{
+  "scope": "Operational diagnostics only; answer/citation correctness requires review.",
+  "groups": {
+    "replay_retrieved": {
+      "contexts": 6,
+      "answered": 0,
+      "abstained": 6,
+      "errors": 0,
+      "provider_requests": 7,
+      "rejection_codes": {
+        "model_abstained": 1,
+        "numeric_mismatch": 1,
+        "orphan_claim": 1,
+        "bridge_not_shared": 1,
+        "final_target_missing": 1,
+        "requirements_unmet": 1
+      }
+    },
+    "annotated_gold_oracle": {
+      "contexts": 6,
+      "answered": 2,
+      "abstained": 4,
+      "errors": 0,
+      "provider_requests": 8,
+      "rejection_codes": {
+        "accepted": 2,
+        "final_target_missing": 1,
+        "bridge_not_shared": 1,
+        "model_abstained": 1,
+        "quote_not_verbatim": 1
+      }
+    }
+  }
+}

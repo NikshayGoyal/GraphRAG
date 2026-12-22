@@ -1,0 +1,108 @@
+{
+  "overall": {
+    "tfidf": {
+      "complete": 17,
+      "n": 60,
+      "recall": 0.5833333333333334
+    },
+    "minilm": {
+      "complete": 21,
+      "n": 60,
+      "recall": 0.65
+    },
+    "adaptive": {
+      "complete": 38,
+      "n": 60,
+      "recall": 0.8083333333333333
+    },
+    "no_links": {
+      "complete": 20,
+      "n": 60,
+      "recall": 0.6416666666666667
+    },
+    "iterative": {
+      "complete": 45,
+      "n": 60,
+      "recall": 0.8666666666666667
+    }
+  },
+  "by_hop": {
+    "2": {
+      "tfidf": {
+        "complete": 17,
+        "n": 60,
+        "recall": 0.5833333333333334
+      },
+      "minilm": {
+        "complete": 21,
+        "n": 60,
+        "recall": 0.65
+      },
+      "adaptive": {
+        "complete": 38,
+        "n": 60,
+        "recall": 0.8083333333333333
+      },
+      "no_links": {
+        "complete": 20,
+        "n": 60,
+        "recall": 0.6416666666666667
+      },
+      "iterative": {
+        "complete": 45,
+        "n": 60,
+        "recall": 0.8666666666666667
+      }
+    }
+  },
+  "prior_overlap": {
+    "shared_component": 0,
+    "shared_support": 0
+  },
+  "iterative_minus": {
+    "tfidf": {
+      "wins": 32,
+      "losses": 4,
+      "ties": 24,
+      "delta_pp": 46.666666666666664,
+      "ci95_pp": [
+        30.0,
+        61.666666666666664
+      ],
+      "exact_p": 1.941574737429619e-06
+    },
+    "minilm": {
+      "wins": 26,
+      "losses": 2,
+      "ties": 32,
+      "delta_pp": 40.0,
+      "ci95_pp": [
+        26.666666666666668,
+        53.333333333333336
+      ],
+      "exact_p": 3.032386302947998e-06
+    },
+    "adaptive": {
+      "wins": 9,
+      "losses": 2,
+      "ties": 49,
+      "delta_pp": 11.666666666666666,
+      "ci95_pp": [
+        1.6666666666666667,
+        21.666666666666668
+      ],
+      "exact_p": 0.0654296875
+    },
+    "no_links": {
+      "wins": 27,
+      "losses": 2,
+      "ties": 31,
+      "delta_pp": 41.66666666666667,
+      "ci95_pp": [
+        28.333333333333332,
+        56.666666666666664
+      ],
+      "exact_p": 1.6242265701293945e-06
+    }
+  }
+}
